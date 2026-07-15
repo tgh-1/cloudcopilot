@@ -158,7 +158,7 @@ Detailed history is in:
 
 ## Exact Next Step
 
-Prepare interview stories step by step, then consolidate a final interview handbook.
+Use the completed interview sprint pack, then refine it with the user's personal stories.
 
 Acceptance criteria:
 
@@ -169,6 +169,7 @@ Acceptance criteria:
 - GitHub repository is published at `https://github.com/tgh-1/cloudcopilot`; `.env` is ignored and was not committed.
 - A technical-product-intern resume project draft and 30-second pitch are stored in `docs/resume_project.md`.
 - The final interview handbook is being built incrementally in `docs/interview_prep.md`; its planned sections include self-introduction, project questions, technical/product questions, behavioral questions, interviewer questions, and a last-minute checklist.
+- A complete five-file interview sprint pack is available under `interview_sprint_pack/`, including the full handbook, last-minute notes, 80-question mock set, evidence checklist, and usage guide.
 
 ## Deployment State
 
