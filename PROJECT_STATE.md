@@ -158,7 +158,7 @@ Detailed history is in:
 
 ## Exact Next Step
 
-Publish the documented project to GitHub, then prepare measured resume bullets.
+Refine the measured resume bullets and prepare interview stories.
 
 Acceptance criteria:
 
@@ -166,7 +166,8 @@ Acceptance criteria:
 - Root `README.md` and deployment operations documentation are complete.
 - The obsolete Nginx 8080 listener is absent; Gunicorn remains private on `127.0.0.1:8000`.
 - Two sanitized portfolio screenshots are stored under `docs/images/` and embedded in the root README.
-- Initialize or connect the GitHub repository without committing `.env`, then write measured resume bullets.
+- GitHub repository is published at `https://github.com/tgh-1/cloudcopilot`; `.env` is ignored and was not committed.
+- A technical-product-intern resume project draft and 30-second pitch are stored in `docs/resume_project.md`.
 
 ## Deployment State
 
