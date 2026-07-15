@@ -158,7 +158,7 @@ Detailed history is in:
 
 ## Exact Next Step
 
-Refine the measured resume bullets and prepare interview stories.
+Prepare interview stories step by step, then consolidate a final interview handbook.
 
 Acceptance criteria:
 
@@ -168,6 +168,7 @@ Acceptance criteria:
 - Two sanitized portfolio screenshots are stored under `docs/images/` and embedded in the root README.
 - GitHub repository is published at `https://github.com/tgh-1/cloudcopilot`; `.env` is ignored and was not committed.
 - A technical-product-intern resume project draft and 30-second pitch are stored in `docs/resume_project.md`.
+- The final interview handbook is being built incrementally in `docs/interview_prep.md`; its planned sections include self-introduction, project questions, technical/product questions, behavioral questions, interviewer questions, and a last-minute checklist.
 
 ## Deployment State
 
