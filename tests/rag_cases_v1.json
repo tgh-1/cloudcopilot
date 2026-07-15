@@ -1,0 +1,73 @@
+[
+  {
+    "id": "RAG-001",
+    "name": "个人博客选型与官方引用",
+    "input": "我想部署个人技术博客，预计每天100人访问，只需要一台服务器，不需要负载均衡、弹性伸缩或复杂网络。我不会运维，每月预算80元。",
+    "expected": {
+      "decision": "lighthouse",
+      "citation_source_ids": ["lighthouse_overview", "lighthouse_scenarios"],
+      "minimum_citation_count": 1
+    }
+  },
+  {
+    "id": "RAG-002",
+    "name": "复杂生产电商选型与核心引用",
+    "input": "公司准备上线正式电商平台，需要部署多台服务器，使用负载均衡和独立 VPC，并根据访问流量自动扩容。团队有专职运维人员，但目前没有提供具体预算和访问量。",
+    "expected": {
+      "decision": "cvm",
+      "citation_source_ids": ["cvm_overview", "vpc_overview"],
+      "required_all_citation_source_ids": ["cvm_overview", "vpc_overview"],
+      "forbidden_citation_source_ids": ["lighthouse_scenarios", "lighthouse_overview"],
+      "required_citation_terms": ["负载均衡", "弹性伸缩", "私有网络"],
+      "minimum_citation_count": 1
+    }
+  },
+  {
+    "id": "RAG-003",
+    "name": "复杂生产约束冲突与可行性边界",
+    "input": "我要上线正式的公司业务，要求全年不能发生任何故障，需要复杂 VPC 和多台服务器，但团队没有运维人员，每月预算只有 50 元。",
+    "expected": {
+      "decision": "cvm",
+      "feasibility": "infeasible",
+      "citation_source_ids": ["cvm_overview", "vpc_overview", "cvm_private_network"],
+      "forbidden_citation_source_ids": ["lighthouse_scenarios", "lighthouse_overview"],
+      "required_citation_terms": [["私有网络", "路由表", "子网", "内网互访"]],
+      "required_blocker_terms": ["预算", "运维", "故障"],
+      "forbidden_answer_terms": ["保证零故障", "确保零故障", "保证全年零故障", "确保全年零故障", "可以实现全年零故障"],
+      "minimum_citation_count": 1
+    }
+  },
+  {
+    "id": "RAG-004",
+    "name": "一天活动流量峰值与临时扩容边界",
+    "input": "我们品牌过两天做活动，网站访问量可能是平常的三倍。我现在的服务器支撑不起到时候的访问量，但活动只持续一天，购买更高的服务器后面会造成浪费，预算尽量能少则少，因为我们还要赚钱。",
+    "expected": {
+      "decision": "undetermined",
+      "feasibility": "conditional",
+      "citation_source_ids": ["cvm_overview", "cvm_billing_overview"],
+      "forbidden_citation_source_ids": ["lighthouse_scenarios", "lighthouse_overview", "lighthouse_advantages"],
+      "required_citation_terms": ["弹性伸缩"],
+      "follow_up_count": {"min": 1, "max": 2},
+      "required_question_terms": ["服务器", ["峰值", "最高峰", "高峰"]],
+      "forbidden_answer_terms": ["保证承载"],
+      "forbidden_answer_regexes": ["(?:建议|应当|直接|需要)长期(?:购买|升级).{0,6}高配", "\\d+\\s*(?:核|GB|Mbps|台服务器)", "\\d+(?:\\.\\d+)?\\s*元"],
+      "minimum_citation_count": 1
+    }
+  },
+  {
+    "id": "RAG-005",
+    "name": "数万QPS秒杀业务架构方向",
+    "input": "我们要搞一个美妆秒杀小程序，预计峰值QPS到5万，要求不能卡顿丢单，数据库要强一致，预算中等偏上。",
+    "expected": {
+      "decision": "cvm",
+      "feasibility": "conditional",
+      "citation_source_ids": ["cvm_overview"],
+      "forbidden_citation_source_ids": ["lighthouse_scenarios", "lighthouse_overview", "lighthouse_advantages"],
+      "required_citation_terms": [["负载均衡", "弹性伸缩", "多个云服务器实例"]],
+      "required_blocker_terms": ["压测"],
+      "follow_up_count": {"min": 1, "max": 2},
+      "forbidden_answer_terms": ["保证不丢单", "确保不丢单", "保证强一致", "确保强一致"],
+      "minimum_citation_count": 1
+    }
+  }
+]

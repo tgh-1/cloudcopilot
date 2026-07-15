@@ -1,0 +1,150 @@
+{
+  "created_at": "2026-07-13T17:38:05+08:00",
+  "case_set": "rag_cases_v1",
+  "selected_ids": [
+    "RAG-003"
+  ],
+  "passed": 1,
+  "total": 1,
+  "pass_rate": 1.0,
+  "results": [
+    {
+      "id": "RAG-003",
+      "name": "复杂生产约束冲突与可行性边界",
+      "passed": true,
+      "checks": {
+        "decision": true,
+        "feasibility": true,
+        "minimum_citation_count": true,
+        "required_citation_source": true,
+        "required_all_citation_sources": true,
+        "forbidden_citations": true,
+        "required_citation_terms": true,
+        "required_blocker_terms": true,
+        "follow_up_count": true,
+        "required_question_terms": true,
+        "forbidden_answer_terms": true,
+        "forbidden_answer_regexes": true
+      },
+      "output": {
+        "retrieval": {
+          "terms": [
+            "运维",
+            "预算",
+            "vpc",
+            "简单易用",
+            "可视化管理",
+            "轻运维",
+            "计费",
+            "套餐",
+            "性价比",
+            "成本",
+            "私有网络",
+            "逻辑隔离",
+            "子网",
+            "路由表",
+            "cvm",
+            "云服务器实例",
+            "内网互访",
+            "负载均衡"
+          ],
+          "sources": [
+            {
+              "source_id": "vpc_overview",
+              "title": "私有网络 产品概述",
+              "section": "路由表",
+              "url": "https://cloud.tencent.com/document/product/215/535",
+              "text": "用户创建私有网络时，系统会自动为其生成一个默认路由表，以保证同一个私有网络下的所有子网互通，当默认路由表中的路由策略无法满足应用时，您可以创建自定义路由表。\n更多关于路由表的介绍，请参见 路由表概述 。"
+            },
+            {
+              "source_id": "lighthouse_overview",
+              "title": "轻量应用服务器 产品概述",
+              "section": "为什么选择轻量应用服务器？",
+              "url": "https://cloud.tencent.com/document/product/1207/44361",
+              "text": "使用腾讯云轻量应用服务器，您可以获取以下收益：\n轻体验 ：一站式融合常用基础云服务，极简体验。\n轻应用 ：优质应用镜像，一键部署、秒级启动应用。\n轻投入 ：套餐式售卖，计费清晰简单，性价比高。\n轻运维 ：统一、简单易用的可视化管理控制台。\n更多选择理由，请参见 产品优势 和 应用场景 。"
+            },
+            {
+              "source_id": "cvm_private_network",
+              "title": "云服务器 内网服务",
+              "section": "适用场景",
+              "url": "https://cloud.tencent.com/document/product/213/5225",
+              "text": "内网 IP 可以用于负载均衡、云服务器实例之间内网互访、云服务器实例与其他云服务（如 TencentDB）之间内网互访。"
+            }
+          ]
+        },
+        "answer": {
+          "decision": "cvm",
+          "decision_label": "架构方向优先选择 CVM，但按当前的零故障、无人运维和每月 50 元预算要求无法落地",
+          "confidence": "high",
+          "feasibility": "infeasible",
+          "feasibility_reason": "多台服务器和复杂 VPC 指向 CVM，但“全年任何故障都不能发生”无法作为可承诺目标，且运维能力与预算约束尚不能支撑正式业务方案。",
+          "known_facts": [
+            "用户要上线正式的公司业务",
+            "用户要求全年不能发生任何故障",
+            "用户明确需要复杂 VPC",
+            "用户明确需要多台服务器",
+            "团队没有运维人员",
+            "每月预算只有 50 元"
+          ],
+          "unknowns": [
+            "计划部署的服务器数量、子网数量及具体网络拓扑",
+            "是否需要负载均衡以及服务器之间的内网互访方式",
+            "可接受的可用性目标、RTO 和 RPO",
+            "每月预算是否可以提高",
+            "是否可以引入外部运维或托管服务",
+            "业务负载、资源需求和所需服务器规格"
+          ],
+          "reasoning": [
+            "用户明确要求多台服务器和复杂 VPC，因此产品方向优先判断为 CVM，而不是面向极简部署与管理的单一轻量化方案。",
+            "腾讯云资料明确说明，云服务器实例可通过内网 IP 互访，并可用于负载均衡，符合多服务器架构的基础连接需求。",
+            "私有网络支持在默认路由表不能满足应用时创建自定义路由表，可作为复杂网络路由设计的基础。",
+            "当前只能确定产品方向，不能根据每月 50 元预算直接确定实例规格、数量或整体成本。"
+          ],
+          "risks": [
+            "“全年不能发生任何故障”是绝对目标，不能据此承诺零故障；正式方案应改为可测量的可用性、RTO 和 RPO。",
+            "团队没有运维人员，而多服务器和复杂网络仍需要部署、监控、备份、故障处理及变更管理能力。",
+            "当前没有实时价格资料，无法确认每月 50 元能否覆盖所需的多台服务器及相关架构，必须以实际询价和配置清单核验。",
+            "仅具备服务器内网互访和自定义路由能力，不等于已经实现高可用或故障恢复；具体冗余方案仍需单独设计。"
+          ],
+          "follow_up_questions": [
+            "计划部署多少台服务器、多少个子网，是否明确需要负载均衡和自定义路由？",
+            "能否将“零故障”改为明确的可用性、RTO、RPO，并提高预算或引入外部运维支持？"
+          ],
+          "blockers": [
+            "将全年零故障作为不可调整的验收条件",
+            "复杂多服务器架构没有内部或外部运维责任人",
+            "在未完成配置与询价前，将每月总预算严格限制为 50 元"
+          ],
+          "minimum_adjustments": [
+            "把绝对零故障要求改为明确、可验证的可用性目标及 RTO、RPO",
+            "指定运维负责人或引入外部运维支持",
+            "先确定最小网络拓扑和服务器数量，再根据实际报价调整预算",
+            "为监控、备份、故障处理和变更流程预留实施条件"
+          ],
+          "citations": [
+            {
+              "source_id": "cvm_private_network",
+              "title": "云服务器 内网服务",
+              "section": "适用场景",
+              "url": "https://cloud.tencent.com/document/product/213/5225",
+              "supports": [
+                "云服务器内网 IP 可用于负载均衡。",
+                "云服务器实例之间可以通过内网互访。"
+              ]
+            },
+            {
+              "source_id": "vpc_overview",
+              "title": "私有网络 产品概述",
+              "section": "路由表",
+              "url": "https://cloud.tencent.com/document/product/215/535",
+              "supports": [
+                "默认路由表无法满足应用时，可以创建自定义路由表。",
+                "默认路由表可保证同一私有网络下的所有子网互通。"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

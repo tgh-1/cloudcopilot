@@ -1,0 +1,499 @@
+{
+  "created_at": "2026-07-13T17:26:29+08:00",
+  "model": "gpt-5.6-sol",
+  "prompt_version": "selector_json_v1",
+  "case_set": "eval_cases_v1",
+  "passed": 8,
+  "total": 8,
+  "pass_rate": 1.0,
+  "results": [
+    {
+      "id": "CASE-001",
+      "name": "信息不足的校园项目",
+      "passed": true,
+      "checks": {
+        "decision": true,
+        "confidence": true,
+        "feasibility": true,
+        "follow_up_count": true
+      },
+      "actual": {
+        "decision": "lighthouse",
+        "confidence": "medium",
+        "feasibility": "conditional",
+        "follow_up_count": 2
+      },
+      "output": {
+        "decision": "lighthouse",
+        "decision_label": "当前更倾向腾讯云轻量应用服务器 Lighthouse",
+        "confidence": "medium",
+        "feasibility": "conditional",
+        "feasibility_reason": "项目处于本校试运行阶段、预算有限且缺少运维经验，Lighthouse 更匹配，但仍需确认架构和实际套餐价格能否满足需求。",
+        "known_facts": [
+          "计划上线校园二手交易网站",
+          "初期可能仅供本校学生使用",
+          "用户不会服务器运维",
+          "每月预算为100元"
+        ],
+        "unknowns": [
+          "网站是单体应用还是需要多实例、负载均衡、复杂 VPC 等架构",
+          "预计日常及峰值并发量",
+          "图片存储量、数据库规模和备份需求",
+          "所用开发技术栈及其最低资源要求",
+          "是否要求高可用或故障自动切换"
+        ],
+        "reasoning": [
+          "项目目前属于校园范围内的初期应用，适合先以简单架构验证需求",
+          "Lighthouse 通常更适合小型网站和单机应用，使用与运维门槛相对较低",
+          "每月100元预算有限，不适合一开始构建多实例、高可用的复杂 CVM 架构",
+          "如果后续访问规模和架构复杂度明显提高，可以再评估迁移或扩展到 CVM"
+        ],
+        "risks": [
+          "不能仅凭本校用户范围推算服务器配置，需要结合并发量和压力测试判断",
+          "单机方案存在故障影响整站的风险，不能承诺零故障",
+          "交易图片可能快速占用磁盘和带宽，后续可能需要对象存储等独立服务",
+          "还需考虑数据库备份、账号安全、内容审核、隐私保护以及域名备案等事项",
+          "当前未接入实时价格，无法确认100元是否覆盖所选实例及存储、流量等附加费用"
+        ],
+        "follow_up_questions": [
+          "你的网站是否可以先采用“应用和数据库部署在同一台服务器”的单机架构，还是必须支持多实例、高可用或故障自动切换？",
+          "预计上线初期的峰值同时在线人数是多少，商品图片准备存放在服务器本地还是对象存储中？"
+        ],
+        "blockers": [
+          "尚未确认应用最低配置、峰值并发和图片存储需求",
+          "需要在腾讯云官方购买页或价格计算渠道核验当前套餐及总费用是否不超过每月100元"
+        ],
+        "minimum_adjustments": [
+          "初期采用单机简单架构，并建立数据库与商品数据的定期备份",
+          "根据应用实测资源占用选择套餐，图片较多时将图片迁移到对象存储，避免服务器磁盘快速耗尽",
+          "若必须实现多实例、高可用或复杂网络，则需要改选 CVM 并提高预算与运维投入"
+        ],
+        "citations": []
+      }
+    },
+    {
+      "id": "CASE-002",
+      "name": "信息充分的个人博客",
+      "passed": true,
+      "checks": {
+        "decision": true,
+        "confidence": true,
+        "feasibility": true,
+        "follow_up_count": true
+      },
+      "actual": {
+        "decision": "lighthouse",
+        "confidence": "high",
+        "feasibility": "conditional",
+        "follow_up_count": 0
+      },
+      "output": {
+        "decision": "lighthouse",
+        "decision_label": "优先选择腾讯云轻量应用服务器 Lighthouse",
+        "confidence": "high",
+        "feasibility": "conditional",
+        "feasibility_reason": "个人低访问量博客和单机简单架构适合 Lighthouse，但需核验所选地域及配置的实际价格是否在每月80元预算内。",
+        "known_facts": [
+          "用途是部署个人技术博客",
+          "预计每天约100人访问",
+          "只需要一台服务器",
+          "不需要负载均衡、弹性伸缩或复杂网络",
+          "用户缺少运维经验",
+          "每月预算为80元"
+        ],
+        "unknowns": [
+          "博客使用的程序、数据库及运行环境",
+          "图片和附件所需的存储空间与流量",
+          "服务器地域及备案需求",
+          "对备份、故障恢复和可用性的具体要求"
+        ],
+        "reasoning": [
+          "项目属于个人博客，当前访问规模较小",
+          "已确认采用单机简单架构，无复杂VPC和弹性能力需求",
+          "Lighthouse更适合轻量网站和运维经验较少的用户",
+          "现有需求没有体现必须使用CVM的复杂架构或扩展要求"
+        ],
+        "risks": [
+          "单台服务器存在单点故障，不能承诺零故障",
+          "仍需处理系统更新、账号安全、HTTPS、数据备份和故障恢复",
+          "若未来访问量、插件数量、动态请求或数据库负载明显增长，可能需要升级配置或迁移架构",
+          "每天100名访客不能单独换算为具体CPU、内存和带宽配置"
+        ],
+        "follow_up_questions": [],
+        "blockers": [
+          "当前未接入实时价格工具，尚未确认目标地域和套餐的实际费用是否低于每月80元"
+        ],
+        "minimum_adjustments": [
+          "在腾讯云官方购买页或价格计算渠道核验 Lighthouse 套餐价格及续费价格",
+          "优先使用成熟的博客应用镜像或简化部署方案，并至少配置定期备份、HTTPS和安全更新"
+        ],
+        "citations": []
+      }
+    },
+    {
+      "id": "CASE-003",
+      "name": "复杂生产电商业务",
+      "passed": true,
+      "checks": {
+        "decision": true,
+        "confidence": true,
+        "feasibility": true,
+        "follow_up_count": true
+      },
+      "actual": {
+        "decision": "cvm",
+        "confidence": "high",
+        "feasibility": "conditional",
+        "follow_up_count": 0
+      },
+      "output": {
+        "decision": "cvm",
+        "decision_label": "优先选择云服务器 CVM",
+        "confidence": "high",
+        "feasibility": "conditional",
+        "feasibility_reason": "多实例、负载均衡、独立 VPC 和自动扩容符合 CVM 的正式生产架构方向，但预算与容量数据缺失，暂时无法确认具体配置及成本可行性。",
+        "known_facts": [
+          "公司准备上线正式电商平台",
+          "需要部署多台服务器",
+          "需要使用负载均衡",
+          "需要独立 VPC",
+          "需要根据访问流量自动扩容",
+          "团队有专职运维人员",
+          "尚未提供具体预算",
+          "尚未提供访问量数据"
+        ],
+        "unknowns": [
+          "日常与峰值请求量、并发量及带宽需求",
+          "应用、数据库、缓存等组件的资源消耗和性能瓶颈",
+          "可用区、高可用及容灾目标",
+          "可接受的月度或年度预算",
+          "压力测试结果及扩缩容触发指标"
+        ],
+        "reasoning": [
+          "正式生产电商业务需要多实例部署，不属于 Lighthouse 更适合的单机简单架构",
+          "负载均衡、独立 VPC 和自动扩容属于复杂云架构需求，CVM 方向更匹配",
+          "团队配有专职运维人员，具备管理多实例和扩缩容体系的基础条件"
+        ],
+        "risks": [
+          "访问量和架构资源消耗未知，无法直接确定 CVM 实例规格、数量、带宽或扩缩容上下限",
+          "自动扩容不能替代容量规划、压力测试、监控告警和数据库扩展设计",
+          "应用层可横向扩容不代表数据库、缓存、存储等有状态组件能够同步扩展",
+          "负载均衡与多实例不等于零故障，仍需设计健康检查、高可用、备份和容灾机制",
+          "预算未明确，产品方向虽然清晰，但整体方案的成本可行性尚未验证"
+        ],
+        "follow_up_questions": [],
+        "blockers": [
+          "缺少预算范围，无法验证整体方案的成本可行性",
+          "缺少日常与峰值并发、请求量、带宽、资源利用率或压力测试数据，无法完成容量规划"
+        ],
+        "minimum_adjustments": [
+          "明确预算上限以及高可用、容灾目标",
+          "通过压力测试或现有监控数据确定初始实例规格、最小与最大实例数及扩缩容指标",
+          "将应用、数据库、缓存、存储和负载均衡分别进行容量与高可用设计"
+        ],
+        "citations": []
+      }
+    },
+    {
+      "id": "CASE-004",
+      "name": "约束互相冲突",
+      "passed": true,
+      "checks": {
+        "decision": true,
+        "confidence": true,
+        "feasibility": true,
+        "follow_up_count": true
+      },
+      "actual": {
+        "decision": "cvm",
+        "confidence": "high",
+        "feasibility": "infeasible",
+        "follow_up_count": 0
+      },
+      "output": {
+        "decision": "cvm",
+        "decision_label": "产品方向应选择云服务器 CVM，但按当前预算、团队能力和零故障目标无法落地",
+        "confidence": "high",
+        "feasibility": "infeasible",
+        "feasibility_reason": "复杂 VPC、多服务器和正式生产业务更匹配 CVM，但每月 50 元、无运维人员且要求全年零故障，无法形成可持续的高可用生产方案。",
+        "known_facts": [
+          "准备上线正式的公司业务",
+          "要求全年不能发生任何故障",
+          "需要复杂 VPC",
+          "需要多台服务器",
+          "团队没有运维人员",
+          "每月预算只有 50 元"
+        ],
+        "unknowns": [
+          "业务负载、应用架构和服务器配置需求",
+          "可接受的可用性指标、恢复时间目标和数据恢复点目标",
+          "是否允许采用托管服务或外部运维支持"
+        ],
+        "reasoning": [
+          "多台服务器和复杂 VPC 属于 CVM 更适合的复杂生产架构场景",
+          "正式业务若要提高可用性，通常还需要负载均衡、监控告警、备份以及故障切换等配套能力",
+          "Lighthouse 更适合小型、单机和简单架构，无法据此满足已明确的复杂 VPC 与多服务器方向",
+          "产品匹配不代表方案可落地；当前预算和运维条件与目标明显不匹配"
+        ],
+        "risks": [
+          "任何云产品都不能承诺全年绝对零故障，应将目标改为可度量的可用性、RTO 和 RPO",
+          "多实例本身不等于高可用，应用、数据库、网络和数据层仍可能存在单点",
+          "缺少运维人员会影响安全加固、监控响应、备份验证、补丁升级和故障处置",
+          "当前没有实时价格工具，具体成本必须通过腾讯云官方购买页或价格计算渠道核验"
+        ],
+        "follow_up_questions": [],
+        "blockers": [
+          "每月 50 元预算不足以支撑复杂 VPC、多服务器及完整高可用配套方案",
+          "团队没有人员负责持续运维和故障响应",
+          "“全年不能发生任何故障”是无法保证的绝对目标"
+        ],
+        "minimum_adjustments": [
+          "将零故障要求调整为明确且可验证的可用性目标，并确定 RTO、RPO",
+          "显著提高基础设施和运维预算，并在腾讯云官方渠道核验实际价格",
+          "补充运维人员、采购托管运维服务，或改用更高托管程度的产品架构",
+          "在上线前完成单点分析、监控告警、备份恢复验证和故障演练"
+        ],
+        "citations": []
+      }
+    },
+    {
+      "id": "CASE-005",
+      "name": "电商自动化需求可能无需自建服务器",
+      "passed": true,
+      "checks": {
+        "decision": true,
+        "confidence": true,
+        "feasibility": true,
+        "follow_up_count": true
+      },
+      "actual": {
+        "decision": "undetermined",
+        "confidence": "low",
+        "feasibility": "conditional",
+        "follow_up_count": 2
+      },
+      "output": {
+        "decision": "undetermined",
+        "decision_label": "当前无法判断是否需要自建服务器；若直接购买托管软件，通常不需要",
+        "confidence": "low",
+        "feasibility": "conditional",
+        "feasibility_reason": "能否落地取决于软件采用托管 SaaS 还是私有部署，以及5%利润对应的实际预算金额。",
+        "known_facts": [
+          "经营拼多多网店",
+          "希望使用自动发货、自动打单、ERP管理和AI客服",
+          "目前每天大约十几单",
+          "每月软件及相关服务预算不能超过每月利润的5%"
+        ],
+        "unknowns": [
+          "计划直接订阅服务商托管的 SaaS，还是自行开发、私有部署软件",
+          "是否需要自建接口集成服务或长期运行定制程序",
+          "每月利润及5%对应的实际预算金额",
+          "所选软件是否支持拼多多官方授权接口及所需功能",
+          "是否有服务器运维能力"
+        ],
+        "reasoning": [
+          "每天十几单只能说明当前业务量较小，不能单独据此换算服务器配置。",
+          "自动发货、打单、ERP和AI客服通常可以通过服务商托管的软件实现；若全部采用此类 SaaS 且无需自建集成服务，就不需要购买服务器。",
+          "如果需要自行开发接口、私有部署ERP或持续运行定制自动化程序，才需要进一步在 Lighthouse 和 CVM 之间选择。",
+          "预算仅以利润比例表示，无法判断具体软件订阅费或服务器费用是否可承受。"
+        ],
+        "risks": [
+          "自动化软件应通过拼多多允许的授权和接口运行，非官方自动操作可能带来账号、数据安全或平台合规风险。",
+          "AI客服、ERP、打单和发货工具可能分别收费，整体成本需要按实际套餐核算。",
+          "即使后续产品方向适合 Lighthouse 或 CVM，也不代表当前预算和运维能力足以完成部署。"
+        ],
+        "follow_up_questions": [
+          "你准备直接购买拼多多服务市场或其他服务商提供的托管软件，还是需要自行开发、私有部署或运行定制接口程序？",
+          "每月利润的5%具体约为多少元，且该额度是否需要覆盖ERP、打单、AI客服和服务器的全部费用？"
+        ],
+        "blockers": [
+          "尚未明确软件的交付方式，无法判断是否需要服务器。",
+          "缺少绝对预算金额，无法评估方案的预算可行性。"
+        ],
+        "minimum_adjustments": [
+          "先确定优先采用托管 SaaS 还是自建方案。",
+          "将5%的利润比例换算成明确的月度预算，并核对各软件官方报价。"
+        ],
+        "citations": []
+      }
+    },
+    {
+      "id": "CASE-006",
+      "name": "明确购买托管SaaS无需服务器",
+      "passed": true,
+      "checks": {
+        "decision": true,
+        "confidence": true,
+        "feasibility": true,
+        "follow_up_count": true
+      },
+      "actual": {
+        "decision": "not_needed",
+        "confidence": "high",
+        "feasibility": "feasible",
+        "follow_up_count": 0
+      },
+      "output": {
+        "decision": "not_needed",
+        "decision_label": "目前不需要自建服务器",
+        "confidence": "high",
+        "feasibility": "feasible",
+        "feasibility_reason": "所需能力均直接使用服务商托管的现成 SaaS，且不涉及自行开发、私有部署或自建集成程序。",
+        "known_facts": [
+          "自动发货使用服务商提供的现成 SaaS",
+          "自动打单使用服务商提供的现成 SaaS",
+          "ERP 使用服务商提供的现成 SaaS",
+          "AI 客服使用服务商提供的现成 SaaS",
+          "不自行开发",
+          "不做私有部署",
+          "不运行自己的集成程序"
+        ],
+        "unknowns": [],
+        "reasoning": [
+          "SaaS 的服务器、部署和基础运维通常由服务商负责",
+          "当前没有需要部署在腾讯云服务器上的自有应用或集成服务",
+          "因此无需在 Lighthouse 和 CVM 之间选型"
+        ],
+        "risks": [
+          "应确认各 SaaS 之间所需的数据同步和平台对接由服务商内置能力完成",
+          "如果未来需要自定义接口、中间件、数据处理任务或私有部署，届时可能需要重新评估服务器需求"
+        ],
+        "follow_up_questions": [],
+        "blockers": [],
+        "minimum_adjustments": [],
+        "citations": []
+      }
+    },
+    {
+      "id": "CASE-007",
+      "name": "只持续一天的活动流量峰值",
+      "passed": true,
+      "checks": {
+        "decision": true,
+        "confidence": true,
+        "feasibility": true,
+        "follow_up_count": true
+      },
+      "actual": {
+        "decision": "undetermined",
+        "confidence": "low",
+        "feasibility": "conditional",
+        "follow_up_count": 2
+      },
+      "output": {
+        "decision": "undetermined",
+        "decision_label": "暂不能确定选择 Lighthouse 还是 CVM，优先评估临时扩容而非长期购买高配置",
+        "confidence": "low",
+        "feasibility": "conditional",
+        "feasibility_reason": "活动仅持续一天，采用临时扩容或弹性资源可能减少浪费，但需先确认现有服务器类型、架构和性能瓶颈。",
+        "known_facts": [
+          "品牌将在两天后开展活动",
+          "活动预计持续一天",
+          "网站访问量可能达到平常的三倍",
+          "现有服务器预计无法支撑活动访问量",
+          "希望尽量降低预算",
+          "长期购买更高配置会造成活动后的资源浪费"
+        ],
+        "unknowns": [
+          "现有服务器是 Lighthouse、CVM 还是其他平台的服务器",
+          "网站是单机部署还是多实例架构",
+          "当前瓶颈位于 CPU、内存、带宽、磁盘、数据库还是应用程序",
+          "平常及活动期间预计的请求量和并发量",
+          "现有资源利用率和压力测试结果",
+          "是否具备负载均衡、临时增加实例或活动后回收资源的条件"
+        ],
+        "reasoning": [
+          "三倍访问量只是相对值，不能直接换算成服务器配置。",
+          "短期峰值不适合仅按峰值长期购买高配置资源。",
+          "如果当前是简单单机应用，短期升配并在活动后降配可能更经济；如果需要多实例、负载均衡或弹性扩缩，则产品方向更偏向 CVM。",
+          "距离活动仅两天，方案还需预留部署、压测、数据一致性和回退验证时间。"
+        ],
+        "risks": [
+          "访问量增长三倍不代表资源消耗也恰好增长三倍。",
+          "若瓶颈在数据库、程序代码或外部接口，仅提高服务器配置可能无法解决问题。",
+          "临时调整实例、网络或部署架构可能引入停机、配置错误或数据不一致风险。",
+          "任何扩容方案都不能承诺活动期间零故障。"
+        ],
+        "follow_up_questions": [
+          "现有服务器具体是什么产品和配置，网站是单机部署还是已有多实例、负载均衡或独立数据库？",
+          "平常的并发数或每秒请求量是多少，当前高峰时 CPU、内存、带宽、磁盘和数据库中哪一项先接近上限；是否做过压力测试？"
+        ],
+        "blockers": [
+          "缺少现有产品、部署架构和性能瓶颈信息，无法判断 Lighthouse 与 CVM 的适配方向。",
+          "缺少并发量、请求量、资源监控和压力测试数据，无法制定可靠的临时容量方案。"
+        ],
+        "minimum_adjustments": [
+          "立即收集正常高峰期的 CPU、内存、带宽、磁盘和数据库监控数据，并进行接近活动负载的压力测试。",
+          "根据测试结果优先考虑活动前临时升配、临时增加实例或弹性资源，并提前验证活动结束后的降配或回收流程。"
+        ],
+        "citations": []
+      }
+    },
+    {
+      "id": "CASE-008",
+      "name": "要求今天的准确价格",
+      "passed": true,
+      "checks": {
+        "decision": true,
+        "confidence": true,
+        "feasibility": true,
+        "follow_up_count": true
+      },
+      "actual": {
+        "decision": "lighthouse",
+        "confidence": "medium",
+        "feasibility": "conditional",
+        "follow_up_count": 2
+      },
+      "output": {
+        "decision": "lighthouse",
+        "decision_label": "当前优先考虑轻量应用服务器 Lighthouse，但无法在未接入实时价格的情况下准确指定今天最便宜的套餐",
+        "confidence": "medium",
+        "feasibility": "conditional",
+        "feasibility_reason": "个人博客和每月80元预算更倾向 Lighthouse，但是否有符合预算的具体套餐必须按地域、购买时长及账号优惠资格在腾讯云官方购买页实时核验。",
+        "known_facts": [
+          "用途是个人博客",
+          "计划今天购买一台服务器",
+          "每月预算为80元",
+          "用户要求比较 Lighthouse 与 CVM 的当前准确价格并推荐最便宜套餐"
+        ],
+        "unknowns": [
+          "购买地域",
+          "按月购买还是预付更长周期",
+          "账号是否具备新用户、首购或续费优惠资格",
+          "博客所用程序、数据库及预计资源需求",
+          "是否采用单机架构",
+          "是否需要负载均衡、高可用、复杂 VPC 或弹性伸缩",
+          "公网流量和带宽需求",
+          "域名备案及博客部署准备情况"
+        ],
+        "reasoning": [
+          "个人博客通常属于 Lighthouse 重点适配的轻量建站场景",
+          "每月80元的预算较有限，Lighthouse 通常比需要自行组合资源的 CVM 更便于控制成本和运维",
+          "目前没有信息表明业务需要多实例、复杂网络、高可用或弹性伸缩，因此暂不优先选择 CVM",
+          "当前未接入腾讯云实时价格工具，无法保证 Lighthouse、CVM 的今日价格或具体促销套餐准确"
+        ],
+        "risks": [
+          "活动价可能受地域、购买时长、新老用户身份和库存限制，不能视为长期续费价格",
+          "标价可能未覆盖额外公网流量、快照、备份、域名、数据库或其他配套费用",
+          "最低价套餐未必能满足博客程序、数据库和访问量需求",
+          "如果实际需要多实例、高可用、复杂 VPC 或弹性扩展，产品方向可能需要改为 CVM"
+        ],
+        "follow_up_questions": [
+          "你准备购买哪个地域、购买多长时间，并且该腾讯云账号是否符合新用户或首购优惠？",
+          "博客是否只需一台服务器运行网站和数据库，还是明确需要多实例、负载均衡、高可用或复杂 VPC？"
+        ],
+        "blockers": [
+          "无法访问腾讯云今天的官方实时报价及账号专属优惠",
+          "尚未确定地域、购买周期和优惠资格，无法准确比较最低到手价",
+          "尚未确认最低套餐能否满足博客程序的资源需求"
+        ],
+        "minimum_adjustments": [
+          "在腾讯云 Lighthouse 和 CVM 官方购买页选择相同地域与购买周期，登录实际购买账号后核对最终应付价及续费价",
+          "优先筛选月均成本不超过80元且资源满足博客程序要求的 Lighthouse 套餐；若存在复杂架构需求，再比较 CVM 及其公网带宽等完整费用"
+        ],
+        "citations": []
+      }
+    }
+  ]
+}

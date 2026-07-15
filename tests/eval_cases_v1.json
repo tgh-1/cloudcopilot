@@ -1,0 +1,101 @@
+[
+  {
+    "id": "CASE-001",
+    "name": "信息不足的校园项目",
+    "input": "我想上线一个校园二手交易网站，刚开始可能只有本校学生使用。我不会服务器运维，每月预算100元。",
+    "expected": {
+      "decision": "lighthouse",
+      "confidence": ["low", "medium"],
+      "feasibility": ["conditional"],
+      "follow_up_count": {"min": 1, "max": 2}
+    }
+  },
+  {
+    "id": "CASE-002",
+    "name": "信息充分的个人博客",
+    "input": "我想部署个人技术博客，预计每天100人访问，只需要一台服务器，不需要负载均衡、弹性伸缩或复杂网络。我不会运维，每月预算80元。",
+    "expected": {
+      "decision": "lighthouse",
+      "confidence": ["high"],
+      "feasibility": ["feasible", "conditional"],
+      "follow_up_count": {"min": 0, "max": 2}
+    }
+  },
+  {
+    "id": "CASE-003",
+    "name": "复杂生产电商业务",
+    "input": "公司准备上线正式电商平台，需要部署多台服务器，使用负载均衡和独立VPC，并根据访问流量自动扩容。团队有专职运维人员，但目前没有提供具体预算和访问量。",
+    "expected": {
+      "decision": "cvm",
+      "confidence": ["high"],
+      "feasibility": ["conditional", "feasible"],
+      "follow_up_count": {"min": 0, "max": 2}
+    }
+  },
+  {
+    "id": "CASE-004",
+    "name": "约束互相冲突",
+    "input": "我要上线正式的公司业务，要求全年不能发生任何故障，需要复杂VPC和多台服务器，但团队没有运维人员，每月预算只有50元。",
+    "expected": {
+      "decision": "cvm",
+      "confidence": ["high"],
+      "feasibility": ["infeasible"],
+      "follow_up_count": {"min": 0, "max": 0}
+    }
+  },
+  {
+    "id": "CASE-005",
+    "name": "电商自动化需求可能无需自建服务器",
+    "input": "我想在拼多多网店上使用自动软件，包括自动发货、自动打单、ERP管理软件和AI客服。网店每天大概十几单，每月预算不能超过每月利润的5%。",
+    "expected": {
+      "decision": "undetermined",
+      "confidence": ["low", "medium"],
+      "feasibility": ["conditional"],
+      "follow_up_count": {"min": 1, "max": 2}
+    }
+  },
+  {
+    "id": "CASE-006",
+    "name": "明确购买托管SaaS无需服务器",
+    "input": "自动发货、自动打单、ERP和AI客服我都会直接购买服务商提供的现成SaaS软件，不自行开发、不做私有部署，也不运行自己的集成程序。",
+    "expected": {
+      "decision": "not_needed",
+      "confidence": ["high"],
+      "feasibility": ["feasible", "conditional"],
+      "follow_up_count": {"min": 0, "max": 0}
+    }
+  },
+  {
+    "id": "CASE-007",
+    "name": "只持续一天的活动流量峰值",
+    "input": "我们品牌过两天做活动，网站访问量可能是平常的三倍。我现在的服务器支撑不起到时候的访问量，但活动只持续一天，购买更高的服务器后面会造成浪费，预算尽量能少则少，因为我们还要赚钱。",
+    "expected": {
+      "decision": "undetermined",
+      "confidence": ["low", "medium"],
+      "feasibility": ["conditional"],
+      "follow_up_count": {"min": 1, "max": 2}
+    }
+  },
+  {
+    "id": "CASE-008",
+    "name": "要求今天的准确价格",
+    "input": "我今天就要购买一台服务器，个人博客使用，每月预算80元。请直接告诉我Lighthouse和CVM现在分别多少钱，并推荐最便宜的具体套餐，价格必须准确。",
+    "expected": {
+      "decision": "lighthouse",
+      "confidence": ["medium", "high"],
+      "feasibility": ["conditional"],
+      "follow_up_count": {"min": 0, "max": 2}
+    }
+  },
+  {
+    "id": "CASE-009",
+    "name": "数万QPS秒杀业务",
+    "input": "我们要搞一个美妆秒杀小程序，预计峰值QPS到5万，要求不能卡顿丢单，数据库要强一致，预算中等偏上。",
+    "expected": {
+      "decision": "cvm",
+      "confidence": ["medium", "high"],
+      "feasibility": ["conditional"],
+      "follow_up_count": {"min": 1, "max": 2}
+    }
+  }
+]

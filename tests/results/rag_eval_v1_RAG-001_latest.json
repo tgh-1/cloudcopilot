@@ -1,0 +1,132 @@
+{
+  "created_at": "2026-07-13T21:10:50+08:00",
+  "case_set": "rag_cases_v1",
+  "selected_ids": [
+    "RAG-001"
+  ],
+  "passed": 1,
+  "total": 1,
+  "pass_rate": 1.0,
+  "results": [
+    {
+      "id": "RAG-001",
+      "name": "个人博客选型与官方引用",
+      "passed": true,
+      "checks": {
+        "decision": true,
+        "feasibility": true,
+        "minimum_citation_count": true,
+        "required_citation_source": true,
+        "required_all_citation_sources": true,
+        "forbidden_citations": true,
+        "required_citation_terms": true,
+        "required_blocker_terms": true,
+        "follow_up_count": true,
+        "required_question_terms": true,
+        "forbidden_answer_terms": true,
+        "forbidden_answer_regexes": true
+      },
+      "output": {
+        "retrieval": {
+          "terms": [
+            "博客",
+            "运维",
+            "预算",
+            "负载均衡",
+            "弹性伸缩",
+            "网站搭建",
+            "简单易用",
+            "可视化管理",
+            "轻运维",
+            "计费",
+            "套餐",
+            "性价比",
+            "成本",
+            "vpc",
+            "网络",
+            "安全组"
+          ],
+          "sources": [
+            {
+              "source_id": "lighthouse_overview",
+              "title": "轻量应用服务器 产品概述",
+              "section": "为什么选择轻量应用服务器？",
+              "url": "https://cloud.tencent.com/document/product/1207/44361",
+              "text": "使用腾讯云轻量应用服务器，您可以获取以下收益：\n轻体验 ：一站式融合常用基础云服务，极简体验。\n轻应用 ：优质应用镜像，一键部署、秒级启动应用。\n轻投入 ：套餐式售卖，计费清晰简单，性价比高。\n轻运维 ：统一、简单易用的可视化管理控制台。\n更多选择理由，请参见 产品优势 和 应用场景 。"
+            },
+            {
+              "source_id": "lighthouse_scenarios",
+              "title": "轻量应用服务器 应用场景",
+              "section": "网站搭建",
+              "url": "https://cloud.tencent.com/document/product/1207/44363",
+              "text": "轻量应用服务器为您提供常用建站类应用模板，快速构建满足业务诉求的网站，例如企业官网、资讯、博客、论坛、电商等。\n推荐应用镜像模板：WordPress、Typecho、宝塔面板。"
+            }
+          ]
+        },
+        "answer": {
+          "decision": "lighthouse",
+          "decision_label": "需要自建服务器，当前优先选择腾讯云轻量应用服务器 Lighthouse",
+          "confidence": "high",
+          "feasibility": "conditional",
+          "feasibility_reason": "博客场景和简化运维需求与 Lighthouse 匹配，但具体套餐能否控制在每月80元内仍需结合所选地域、配置及当前价格确认。",
+          "known_facts": [
+            "用户要部署个人技术博客。",
+            "预计每天约100人访问。",
+            "只需要一台服务器。",
+            "不需要负载均衡、弹性伸缩或复杂网络。",
+            "用户不会运维。",
+            "每月预算为80元。"
+          ],
+          "unknowns": [
+            "计划使用 WordPress、Typecho 还是静态博客。",
+            "博客程序、数据库及图片等内容所需的实际存储空间。",
+            "目标地域及当前可购买套餐是否符合每月80元预算。"
+          ],
+          "reasoning": [
+            "用户需要自行部署博客并明确只使用一台服务器，因此需要自建服务器。",
+            "腾讯云官方将博客列为 Lighthouse 的网站搭建场景，并提供 WordPress、Typecho 等应用镜像模板。",
+            "用户不会运维，而 Lighthouse 提供应用镜像、一键部署和简单易用的可视化管理控制台，更符合其简化部署与运维的诉求。",
+            "用户明确不需要负载均衡、弹性伸缩或复杂网络，当前没有必须优先选择 CVM 的架构要求。"
+          ],
+          "risks": [
+            "当前没有实时价格信息，不能确认具体地域和套餐一定低于每月80元。",
+            "单服务器方案没有负载均衡或多实例冗余，服务器发生故障或维护时，博客可能暂时无法访问。",
+            "每天访问人数不能直接换算为 CPU、内存和带宽配置，最终规格还会受到博客程序、插件、图片数量和单次访问资源消耗影响。"
+          ],
+          "follow_up_questions": [
+            "你准备使用 WordPress、Typecho 还是静态博客？预计图片等文件需要多少存储空间？"
+          ],
+          "blockers": [
+            "若目标地域中满足程序和存储需求的可购套餐超过每月80元，需要调整套餐需求、地域或预算。"
+          ],
+          "minimum_adjustments": [
+            "优先使用 Lighthouse 的 WordPress 或 Typecho 应用镜像，减少手工安装和运维工作。",
+            "购买前根据博客程序和存储需求核对套餐配置及实际价格，确保不超过预算。"
+          ],
+          "citations": [
+            {
+              "source_id": "lighthouse_scenarios",
+              "title": "轻量应用服务器 应用场景",
+              "section": "网站搭建",
+              "url": "https://cloud.tencent.com/document/product/1207/44363",
+              "supports": [
+                "轻量应用服务器适用于博客等网站搭建场景。",
+                "轻量应用服务器提供 WordPress、Typecho 等推荐应用镜像模板。"
+              ]
+            },
+            {
+              "source_id": "lighthouse_overview",
+              "title": "轻量应用服务器 产品概述",
+              "section": "为什么选择轻量应用服务器？",
+              "url": "https://cloud.tencent.com/document/product/1207/44361",
+              "supports": [
+                "轻量应用服务器提供应用镜像、一键部署和简单易用的可视化管理控制台。",
+                "轻量应用服务器采用套餐式售卖，计费清晰简单。"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

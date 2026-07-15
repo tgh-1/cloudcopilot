@@ -1,0 +1,476 @@
+{
+  "created_at": "2026-07-15T14:19:06+08:00",
+  "case_count": 15,
+  "hit_at_1": 1.0,
+  "hit_at_3": 1.0,
+  "records": [
+    {
+      "id": "RET-001",
+      "query": "个人博客不会运维，应该选择什么服务器？",
+      "expected_source_ids": [
+        "lighthouse_overview",
+        "lighthouse_scenarios"
+      ],
+      "actual_top3_source_ids": [
+        "lighthouse_overview",
+        "lighthouse_scenarios",
+        "lighthouse_advantages"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "top3": [
+        {
+          "source_id": "lighthouse_overview",
+          "section": "为什么选择轻量应用服务器？",
+          "score": 21.184
+        },
+        {
+          "source_id": "lighthouse_scenarios",
+          "section": "网站搭建",
+          "score": 20.588
+        },
+        {
+          "source_id": "lighthouse_advantages",
+          "section": "简单易用",
+          "score": 15.173
+        }
+      ]
+    },
+    {
+      "id": "RET-002",
+      "query": "复杂生产电商平台",
+      "expected_source_ids": [
+        "cvm_overview"
+      ],
+      "actual_top3_source_ids": [
+        "cvm_overview",
+        "cvm_overview",
+        "cvm_overview"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "top3": [
+        {
+          "source_id": "cvm_overview",
+          "section": "快速购买及自定义配置云服务器",
+          "score": 33.369
+        },
+        {
+          "source_id": "cvm_overview",
+          "section": "其他相关产品",
+          "score": 27.11
+        },
+        {
+          "source_id": "cvm_overview",
+          "section": "什么是腾讯云云服务器？",
+          "score": 13.836
+        }
+      ]
+    },
+    {
+      "id": "RET-003",
+      "query": "想快速搭建 WordPress 网站",
+      "expected_source_ids": [
+        "lighthouse_scenarios",
+        "lighthouse_advantages"
+      ],
+      "actual_top3_source_ids": [
+        "lighthouse_scenarios",
+        "lighthouse_comparison",
+        "lighthouse_overview"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "top3": [
+        {
+          "source_id": "lighthouse_scenarios",
+          "section": "网站搭建",
+          "score": 37.328
+        },
+        {
+          "source_id": "lighthouse_comparison",
+          "section": "正文",
+          "score": 21.542
+        },
+        {
+          "source_id": "lighthouse_overview",
+          "section": "为什么选择轻量应用服务器？",
+          "score": 11.678
+        }
+      ]
+    },
+    {
+      "id": "RET-004",
+      "query": "学生学习 Linux 和做开发测试环境",
+      "expected_source_ids": [
+        "lighthouse_scenarios"
+      ],
+      "actual_top3_source_ids": [
+        "lighthouse_scenarios",
+        "lighthouse_overview",
+        "cvm_overview"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "top3": [
+        {
+          "source_id": "lighthouse_scenarios",
+          "section": "开发测试环境",
+          "score": 15.173
+        },
+        {
+          "source_id": "lighthouse_overview",
+          "section": "什么是轻量应用服务器（Tencent Cloud Lighthouse）？",
+          "score": 6.069
+        },
+        {
+          "source_id": "cvm_overview",
+          "section": "快速购买及自定义配置云服务器",
+          "score": 5.935
+        }
+      ]
+    },
+    {
+      "id": "RET-005",
+      "query": "需要负载均衡和弹性伸缩的多实例架构",
+      "expected_source_ids": [
+        "cvm_overview"
+      ],
+      "actual_top3_source_ids": [
+        "cvm_overview",
+        "lighthouse_overview",
+        "cvm_overview"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "top3": [
+        {
+          "source_id": "cvm_overview",
+          "section": "其他相关产品",
+          "score": 33.828
+        },
+        {
+          "source_id": "lighthouse_overview",
+          "section": "与云服务器 CVM 的区别",
+          "score": 10.042
+        },
+        {
+          "source_id": "cvm_overview",
+          "section": "什么是腾讯云云服务器？",
+          "score": 10.042
+        }
+      ]
+    },
+    {
+      "id": "RET-006",
+      "query": "需要自定义 CPU 内存硬盘网络和安全组",
+      "expected_source_ids": [
+        "cvm_overview"
+      ],
+      "actual_top3_source_ids": [
+        "cvm_overview",
+        "cvm_overview"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "top3": [
+        {
+          "source_id": "cvm_overview",
+          "section": "相关概念",
+          "score": 6.422
+        },
+        {
+          "source_id": "cvm_overview",
+          "section": "什么是腾讯云云服务器？",
+          "score": 3.793
+        }
+      ]
+    },
+    {
+      "id": "RET-007",
+      "query": "Lighthouse 和 CVM 有什么区别？",
+      "expected_source_ids": [
+        "lighthouse_comparison",
+        "lighthouse_overview"
+      ],
+      "actual_top3_source_ids": [
+        "lighthouse_overview",
+        "lighthouse_overview",
+        "cvm_overview"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "top3": [
+        {
+          "source_id": "lighthouse_overview",
+          "section": "什么是轻量应用服务器（Tencent Cloud Lighthouse）？",
+          "score": 12.269
+        },
+        {
+          "source_id": "lighthouse_overview",
+          "section": "与云服务器 CVM 的区别",
+          "score": 10.042
+        },
+        {
+          "source_id": "cvm_overview",
+          "section": "什么是腾讯云云服务器？",
+          "score": 10.042
+        }
+      ]
+    },
+    {
+      "id": "RET-008",
+      "query": "CVM 的费用由哪些部分组成？",
+      "expected_source_ids": [
+        "cvm_billing_overview"
+      ],
+      "actual_top3_source_ids": [
+        "cvm_billing_overview",
+        "cvm_billing_overview",
+        "cvm_billing_overview"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "top3": [
+        {
+          "source_id": "cvm_billing_overview",
+          "section": "镜像",
+          "score": 36.326
+        },
+        {
+          "source_id": "cvm_billing_overview",
+          "section": "计费模式",
+          "score": 35.05
+        },
+        {
+          "source_id": "cvm_billing_overview",
+          "section": "存储",
+          "score": 33.749
+        }
+      ]
+    },
+    {
+      "id": "RET-009",
+      "query": "预算有限，希望套餐计费简单清晰",
+      "expected_source_ids": [
+        "lighthouse_overview",
+        "lighthouse_advantages"
+      ],
+      "actual_top3_source_ids": [
+        "lighthouse_overview",
+        "cvm_billing_overview",
+        "cvm_billing_overview"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "top3": [
+        {
+          "source_id": "lighthouse_overview",
+          "section": "为什么选择轻量应用服务器？",
+          "score": 27.012
+        },
+        {
+          "source_id": "cvm_billing_overview",
+          "section": "计费模式",
+          "score": 17.807
+        },
+        {
+          "source_id": "cvm_billing_overview",
+          "section": "网络带宽",
+          "score": 16.023
+        }
+      ]
+    },
+    {
+      "id": "RET-010",
+      "query": "用应用镜像一键部署 Web 应用",
+      "expected_source_ids": [
+        "lighthouse_advantages",
+        "lighthouse_scenarios"
+      ],
+      "actual_top3_source_ids": [
+        "lighthouse_scenarios",
+        "lighthouse_overview",
+        "lighthouse_comparison"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "top3": [
+        {
+          "source_id": "lighthouse_scenarios",
+          "section": "Web 应用",
+          "score": 51.514
+        },
+        {
+          "source_id": "lighthouse_overview",
+          "section": "为什么选择轻量应用服务器？",
+          "score": 29.609
+        },
+        {
+          "source_id": "lighthouse_comparison",
+          "section": "正文",
+          "score": 27.316
+        }
+      ]
+    },
+    {
+      "id": "RET-011",
+      "query": "多台云服务器需要独立 VPC、子网和路由表进行逻辑隔离",
+      "expected_source_ids": [
+        "vpc_overview"
+      ],
+      "actual_top3_source_ids": [
+        "vpc_overview",
+        "vpc_overview",
+        "vpc_overview"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "top3": [
+        {
+          "source_id": "vpc_overview",
+          "section": "子网",
+          "score": 40.14
+        },
+        {
+          "source_id": "vpc_overview",
+          "section": "路由表",
+          "score": 38.275
+        },
+        {
+          "source_id": "vpc_overview",
+          "section": "私有网络安全",
+          "score": 36.64
+        }
+      ]
+    },
+    {
+      "id": "RET-012",
+      "query": "CVM 多实例通过内网互访并接入负载均衡",
+      "expected_source_ids": [
+        "cvm_private_network",
+        "cvm_overview"
+      ],
+      "actual_top3_source_ids": [
+        "cvm_private_network",
+        "vpc_overview",
+        "cvm_overview"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "top3": [
+        {
+          "source_id": "cvm_private_network",
+          "section": "适用场景",
+          "score": 25.842
+        },
+        {
+          "source_id": "vpc_overview",
+          "section": "私有网络安全",
+          "score": 25.474
+        },
+        {
+          "source_id": "cvm_overview",
+          "section": "其他相关产品",
+          "score": 24.134
+        }
+      ]
+    },
+    {
+      "id": "RET-013",
+      "query": "正式公司业务需要复杂 VPC 和多台服务器，但没有运维人员且预算很低",
+      "expected_source_ids": [
+        "vpc_overview",
+        "cvm_private_network",
+        "cvm_overview"
+      ],
+      "actual_top3_source_ids": [
+        "vpc_overview",
+        "vpc_overview",
+        "vpc_overview"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "top3": [
+        {
+          "source_id": "vpc_overview",
+          "section": "路由表",
+          "score": 38.275
+        },
+        {
+          "source_id": "vpc_overview",
+          "section": "子网",
+          "score": 37.645
+        },
+        {
+          "source_id": "vpc_overview",
+          "section": "私有网络安全",
+          "score": 36.64
+        }
+      ]
+    },
+    {
+      "id": "RET-014",
+      "query": "活动只持续一天，网站出现流量峰值，希望临时扩容后回收资源",
+      "expected_source_ids": [
+        "cvm_overview",
+        "cvm_billing_overview"
+      ],
+      "actual_top3_source_ids": [
+        "cvm_overview",
+        "lighthouse_scenarios",
+        "lighthouse_overview"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "top3": [
+        {
+          "source_id": "cvm_overview",
+          "section": "其他相关产品",
+          "score": 21.598
+        },
+        {
+          "source_id": "lighthouse_scenarios",
+          "section": "网站搭建",
+          "score": 11.488
+        },
+        {
+          "source_id": "lighthouse_overview",
+          "section": "其他相关云产品",
+          "score": 8.565
+        }
+      ]
+    },
+    {
+      "id": "RET-015",
+      "query": "美妆秒杀小程序峰值QPS到5万，不能卡顿丢单",
+      "expected_source_ids": [
+        "cvm_overview"
+      ],
+      "actual_top3_source_ids": [
+        "cvm_overview",
+        "cvm_overview",
+        "cvm_overview"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "top3": [
+        {
+          "source_id": "cvm_overview",
+          "section": "其他相关产品",
+          "score": 33.828
+        },
+        {
+          "source_id": "cvm_overview",
+          "section": "什么是腾讯云云服务器？",
+          "score": 13.836
+        },
+        {
+          "source_id": "cvm_overview",
+          "section": "相关概念",
+          "score": 13.836
+        }
+      ]
+    }
+  ]
+}

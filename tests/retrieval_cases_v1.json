@@ -1,0 +1,77 @@
+[
+  {
+    "id": "RET-001",
+    "query": "个人博客不会运维，应该选择什么服务器？",
+    "expected_source_ids": ["lighthouse_overview", "lighthouse_scenarios"]
+  },
+  {
+    "id": "RET-002",
+    "query": "复杂生产电商平台",
+    "expected_source_ids": ["cvm_overview"]
+  },
+  {
+    "id": "RET-003",
+    "query": "想快速搭建 WordPress 网站",
+    "expected_source_ids": ["lighthouse_scenarios", "lighthouse_advantages"]
+  },
+  {
+    "id": "RET-004",
+    "query": "学生学习 Linux 和做开发测试环境",
+    "expected_source_ids": ["lighthouse_scenarios"]
+  },
+  {
+    "id": "RET-005",
+    "query": "需要负载均衡和弹性伸缩的多实例架构",
+    "expected_source_ids": ["cvm_overview"]
+  },
+  {
+    "id": "RET-006",
+    "query": "需要自定义 CPU 内存硬盘网络和安全组",
+    "expected_source_ids": ["cvm_overview"]
+  },
+  {
+    "id": "RET-007",
+    "query": "Lighthouse 和 CVM 有什么区别？",
+    "expected_source_ids": ["lighthouse_comparison", "lighthouse_overview"]
+  },
+  {
+    "id": "RET-008",
+    "query": "CVM 的费用由哪些部分组成？",
+    "expected_source_ids": ["cvm_billing_overview"]
+  },
+  {
+    "id": "RET-009",
+    "query": "预算有限，希望套餐计费简单清晰",
+    "expected_source_ids": ["lighthouse_overview", "lighthouse_advantages"]
+  },
+  {
+    "id": "RET-010",
+    "query": "用应用镜像一键部署 Web 应用",
+    "expected_source_ids": ["lighthouse_advantages", "lighthouse_scenarios"]
+  },
+  {
+    "id": "RET-011",
+    "query": "多台云服务器需要独立 VPC、子网和路由表进行逻辑隔离",
+    "expected_source_ids": ["vpc_overview"]
+  },
+  {
+    "id": "RET-012",
+    "query": "CVM 多实例通过内网互访并接入负载均衡",
+    "expected_source_ids": ["cvm_private_network", "cvm_overview"]
+  },
+  {
+    "id": "RET-013",
+    "query": "正式公司业务需要复杂 VPC 和多台服务器，但没有运维人员且预算很低",
+    "expected_source_ids": ["vpc_overview", "cvm_private_network", "cvm_overview"]
+  },
+  {
+    "id": "RET-014",
+    "query": "活动只持续一天，网站出现流量峰值，希望临时扩容后回收资源",
+    "expected_source_ids": ["cvm_overview", "cvm_billing_overview"]
+  },
+  {
+    "id": "RET-015",
+    "query": "美妆秒杀小程序峰值QPS到5万，不能卡顿丢单",
+    "expected_source_ids": ["cvm_overview"]
+  }
+]

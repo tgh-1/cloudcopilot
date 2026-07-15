@@ -1,0 +1,586 @@
+{
+  "version": "v1",
+  "built_at": "2026-07-13T17:14:56+08:00",
+  "source_count": 8,
+  "chunk_count": 48,
+  "source_stats": [
+    {
+      "source_id": "lighthouse_overview",
+      "title": "轻量应用服务器 产品概述",
+      "chunks": 5,
+      "characters": 803
+    },
+    {
+      "source_id": "lighthouse_advantages",
+      "title": "轻量应用服务器 产品优势",
+      "chunks": 6,
+      "characters": 438
+    },
+    {
+      "source_id": "lighthouse_scenarios",
+      "title": "轻量应用服务器 应用场景",
+      "chunks": 9,
+      "characters": 677
+    },
+    {
+      "source_id": "lighthouse_comparison",
+      "title": "轻量应用服务器 与其他产品对比",
+      "chunks": 1,
+      "characters": 627
+    },
+    {
+      "source_id": "cvm_overview",
+      "title": "云服务器 CVM 概述",
+      "chunks": 6,
+      "characters": 1291
+    },
+    {
+      "source_id": "cvm_billing_overview",
+      "title": "云服务器 CVM 计费概述",
+      "chunks": 6,
+      "characters": 1126
+    },
+    {
+      "source_id": "vpc_overview",
+      "title": "私有网络 产品概述",
+      "chunks": 7,
+      "characters": 1248
+    },
+    {
+      "source_id": "cvm_private_network",
+      "title": "云服务器 内网服务",
+      "chunks": 8,
+      "characters": 1542
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "lighthouse_overview::001",
+      "source_id": "lighthouse_overview",
+      "product": "lighthouse",
+      "title": "轻量应用服务器 产品概述",
+      "section": "什么是轻量应用服务器（Tencent Cloud Lighthouse）？",
+      "text": "轻量应用服务器（Tencent Cloud Lighthouse）是新一代开箱即用、面向轻量应用场景的云服务器产品，助力中小企业和开发者便捷高效的在云端构建网站、Web 应用、小程序/小游戏、电商应用、云盘/图床以及各类开发测试和学习环境。",
+      "url": "https://cloud.tencent.com/document/product/1207/44361",
+      "verified_at": "2026-07-13",
+      "content_hash": "1b21d80367d397660a860ab365046ed710759c355cb23ec94915af1d8c100ce5"
+    },
+    {
+      "chunk_id": "lighthouse_overview::002",
+      "source_id": "lighthouse_overview",
+      "product": "lighthouse",
+      "title": "轻量应用服务器 产品概述",
+      "section": "为什么选择轻量应用服务器？",
+      "text": "使用腾讯云轻量应用服务器，您可以获取以下收益：\n轻体验 ：一站式融合常用基础云服务，极简体验。\n轻应用 ：优质应用镜像，一键部署、秒级启动应用。\n轻投入 ：套餐式售卖，计费清晰简单，性价比高。\n轻运维 ：统一、简单易用的可视化管理控制台。\n更多选择理由，请参见 产品优势 和 应用场景 。",
+      "url": "https://cloud.tencent.com/document/product/1207/44361",
+      "verified_at": "2026-07-13",
+      "content_hash": "7cd4ca84bcfa5ec8a1b79862aa2fc095227c6c0fef50f82dfa3ff45affb80f51"
+    },
+    {
+      "chunk_id": "lighthouse_overview::003",
+      "source_id": "lighthouse_overview",
+      "product": "lighthouse",
+      "title": "轻量应用服务器 产品概述",
+      "section": "基本概念",
+      "text": "如需了解轻量应用服务器更多信息，请参见 基本概念 。",
+      "url": "https://cloud.tencent.com/document/product/1207/44361",
+      "verified_at": "2026-07-13",
+      "content_hash": "9b5a91855378c49e934e871550b27df46195b530a7f9ab62bc09af6041ba901a"
+    },
+    {
+      "chunk_id": "lighthouse_overview::004",
+      "source_id": "lighthouse_overview",
+      "product": "lighthouse",
+      "title": "轻量应用服务器 产品概述",
+      "section": "与云服务器 CVM 的区别",
+      "text": "相比云服务器 CVM，轻量应用服务器更加聚焦于中小企业与开发者的体验、更加贴近轻量级的应用场景。轻量应用服务器精简了云服务器 CVM 的高阶概念与功能，并且以高性价比套餐形式整体售卖云资源，将热门软件打包实现一键构建应用，提供了极简上云体验，是中小企业与开发者使用腾讯云的最佳入门途径。更多信息请参见 与云服务器 CVM 对比 。",
+      "url": "https://cloud.tencent.com/document/product/1207/44361",
+      "verified_at": "2026-07-13",
+      "content_hash": "3e4a24477e6d2bed642fe0f5dbd3ca1c7353e7adedb76a719e9b9f217d977db8"
+    },
+    {
+      "chunk_id": "lighthouse_overview::005",
+      "source_id": "lighthouse_overview",
+      "product": "lighthouse",
+      "title": "轻量应用服务器 产品概述",
+      "section": "其他相关云产品",
+      "text": "如果您的业务场景有轻量级数据库需求，则可使用 轻量数据库服务 。\n如果您想要在 Internet 上建立网站并发布信息，则需注册相应的域名并完成备案（所有对中国大陆境内提供服务的网站都必须先进行 ICP 备案）。更多信息，请参见 域名注册 及 网站备案 。\n如果您想通过域名直接访问您的网站，则需将域名进行绑定及解析。更多信息，请参见 云解析 DNS 。\n如果您想要使网站具备 HTTPS 解决方案、身份验证及数据加密传输，则需安装安全套接层（SSL）证书。更多信息，请参见 SSL 证书 。\n如果您想对 腾讯云可观测平台 支持的轻量应用服务器资源设置性能消耗类指标的阈值告警，使发生异常时可及时通过微信、邮件、短信、电话等渠道通知您采取措施，则需创建告警策略。更多信息，请参见 新建告警策略 。",
+      "url": "https://cloud.tencent.com/document/product/1207/44361",
+      "verified_at": "2026-07-13",
+      "content_hash": "7b7ba2ca865f22032dc4f024a94aa86cc8ec0e2d990e67c98573929cd8eef848"
+    },
+    {
+      "chunk_id": "lighthouse_advantages::001",
+      "source_id": "lighthouse_advantages",
+      "product": "lighthouse",
+      "title": "轻量应用服务器 产品优势",
+      "section": "简单易用",
+      "text": "简化云服务操作、使用和管理的复杂度，实现计算、网络和存储等基础设施的自动配置，帮助您快速上手，让您专注于业务和应用场景创新。",
+      "url": "https://cloud.tencent.com/document/product/1207/44362",
+      "verified_at": "2026-07-13",
+      "content_hash": "9fa412538518c775490c714bec9b5a83415d87d20f87728b1b020cc609b5abf1"
+    },
+    {
+      "chunk_id": "lighthouse_advantages::002",
+      "source_id": "lighthouse_advantages",
+      "product": "lighthouse",
+      "title": "轻量应用服务器 产品优势",
+      "section": "一键秒级构建应用",
+      "text": "提供多种预配置的操作系统、开发环境和应用栈，如 Linux 和 Windows 操作系统、ASP.NET、LAMP 以及 WordPress 等，实现一键部署、秒级启动应用以及应用初始化配置。",
+      "url": "https://cloud.tencent.com/document/product/1207/44362",
+      "verified_at": "2026-07-13",
+      "content_hash": "f38237f63647e63e00532b01129742e3551736c2ecd388726f4a87f49fff8424"
+    },
+    {
+      "chunk_id": "lighthouse_advantages::003",
+      "source_id": "lighthouse_advantages",
+      "product": "lighthouse",
+      "title": "轻量应用服务器 产品优势",
+      "section": "高性价比",
+      "text": "您可以按照购买时长（月付、季付、年付等）选择不同的整体价格套餐，并能够享受多种折扣优惠。",
+      "url": "https://cloud.tencent.com/document/product/1207/44362",
+      "verified_at": "2026-07-13",
+      "content_hash": "182078ac29fb9466fd220f44754bd0d138321204358cc6c2f60c933a5b972c36"
+    },
+    {
+      "chunk_id": "lighthouse_advantages::004",
+      "source_id": "lighthouse_advantages",
+      "product": "lighthouse",
+      "title": "轻量应用服务器 产品优势",
+      "section": "稳定可靠",
+      "text": "提供稳定的网络带宽、时延和下载/上传速度，并保障稳定的云服务器 I/O 读写性能。具备极高的服务可用性和数据可靠性，提供相比传统虚拟专用服务器（VPS） 产品更强的高可靠能力。",
+      "url": "https://cloud.tencent.com/document/product/1207/44362",
+      "verified_at": "2026-07-13",
+      "content_hash": "3f54223997526fd2718994819799e36823b3b33efd3e8e8600a553aacf5aacf7"
+    },
+    {
+      "chunk_id": "lighthouse_advantages::005",
+      "source_id": "lighthouse_advantages",
+      "product": "lighthouse",
+      "title": "轻量应用服务器 产品优势",
+      "section": "优质镜像",
+      "text": "提供多样且高质量的应用模板和操作系统镜像，以及丰富的应用生态，帮助您轻松高效地配置和管理各种应用。",
+      "url": "https://cloud.tencent.com/document/product/1207/44362",
+      "verified_at": "2026-07-13",
+      "content_hash": "5179148cdeb5bd6c66291b5c3c30b7dafdb394af4251d3baa88f3e0d20567153"
+    },
+    {
+      "chunk_id": "lighthouse_advantages::006",
+      "source_id": "lighthouse_advantages",
+      "product": "lighthouse",
+      "title": "轻量应用服务器 产品优势",
+      "section": "安全防护",
+      "text": "默认免费开通 DDoS 基础防护 和 主机安全基础版 防护，帮助用户构建服务器安全防护体系。不同用户之间资源全面隔离，保证您云上资源的安全性，并提供防火墙服务实现网络安全防护，保障业务安全稳定运行。",
+      "url": "https://cloud.tencent.com/document/product/1207/44362",
+      "verified_at": "2026-07-13",
+      "content_hash": "8512627e9c614b94b693ba56468193b1d9094d50267bcb58c97a689e5b3c292c"
+    },
+    {
+      "chunk_id": "lighthouse_scenarios::001",
+      "source_id": "lighthouse_scenarios",
+      "product": "lighthouse",
+      "title": "轻量应用服务器 应用场景",
+      "section": "网站搭建",
+      "text": "轻量应用服务器为您提供常用建站类应用模板，快速构建满足业务诉求的网站，例如企业官网、资讯、博客、论坛、电商等。\n推荐应用镜像模板：WordPress、Typecho、宝塔面板。",
+      "url": "https://cloud.tencent.com/document/product/1207/44363",
+      "verified_at": "2026-07-13",
+      "content_hash": "d210255cb428afad37334e56ee879b4bc76456bd8c425e3ef550278cadab10ca"
+    },
+    {
+      "chunk_id": "lighthouse_scenarios::002",
+      "source_id": "lighthouse_scenarios",
+      "product": "lighthouse",
+      "title": "轻量应用服务器 应用场景",
+      "section": "Web 应用",
+      "text": "轻量应用服务器提供预置常用 Web 开发平台（例如 LAMP、Node.js、ASP.NET等）的应用模板，帮助开发者随时随地在云端快速构建通用 Web 应用程序。\n推荐应用镜像模板：LAMP、Node.js、ASP.NET。",
+      "url": "https://cloud.tencent.com/document/product/1207/44363",
+      "verified_at": "2026-07-13",
+      "content_hash": "512e9454c65da2585a16c5e54d0db30353d06f64f7846d81441c31babf455e60"
+    },
+    {
+      "chunk_id": "lighthouse_scenarios::003",
+      "source_id": "lighthouse_scenarios",
+      "product": "lighthouse",
+      "title": "轻量应用服务器 应用场景",
+      "section": "小程序后台",
+      "text": "适合于构建微信小程序、小游戏以及公众号后台服务，降低维护成本，让用户专注于业务开发。\n推荐应用镜像模板：Node.js、OpenFaaS。",
+      "url": "https://cloud.tencent.com/document/product/1207/44363",
+      "verified_at": "2026-07-13",
+      "content_hash": "b03c17007e1cfa0bdc26ff457086245f5e2ae1fb4014baaaed2d46f76b9d2e3c"
+    },
+    {
+      "chunk_id": "lighthouse_scenarios::004",
+      "source_id": "lighthouse_scenarios",
+      "product": "lighthouse",
+      "title": "轻量应用服务器 应用场景",
+      "section": "跨境电商",
+      "text": "快速搭建外贸独立站、店铺管理环境，为境内外顾客提供稳定、优质的服务。\n推荐应用镜像模板：WooCommerce、WordPress、Windows Server。",
+      "url": "https://cloud.tencent.com/document/product/1207/44363",
+      "verified_at": "2026-07-13",
+      "content_hash": "438c8d39d6914682182e83e75f3ea64aacb50aff339bb13eda247eaedceebe33"
+    },
+    {
+      "chunk_id": "lighthouse_scenarios::005",
+      "source_id": "lighthouse_scenarios",
+      "product": "lighthouse",
+      "title": "轻量应用服务器 应用场景",
+      "section": "私有云盘",
+      "text": "提供高性价比存储型套餐以及云盘应用镜像，帮助个人和中小团队便捷高效部署私有云盘。\n推荐应用镜像模板：Cloudreve。",
+      "url": "https://cloud.tencent.com/document/product/1207/44363",
+      "verified_at": "2026-07-13",
+      "content_hash": "73bf4553f37abcd8c9a251ae8d6b585abb758792d2596d2e5d65091c84720c65"
+    },
+    {
+      "chunk_id": "lighthouse_scenarios::006",
+      "source_id": "lighthouse_scenarios",
+      "product": "lighthouse",
+      "title": "轻量应用服务器 应用场景",
+      "section": "开发测试环境",
+      "text": "适合在云端快速构建即开即用的远程开发、测试项目，运行定时任务、自动任务等。\n推荐应用镜像模板：Docker CE、K3s、LAMP、CloudStudio。",
+      "url": "https://cloud.tencent.com/document/product/1207/44363",
+      "verified_at": "2026-07-13",
+      "content_hash": "f746d5177365bf6540111fbc3074ef472dc2d6d7404e36edfd1881d7df9f574c"
+    },
+    {
+      "chunk_id": "lighthouse_scenarios::007",
+      "source_id": "lighthouse_scenarios",
+      "product": "lighthouse",
+      "title": "轻量应用服务器 应用场景",
+      "section": "云端学习与实训环境",
+      "text": "帮助学员随时随地在云端构建即开即用的学习、开发实验课堂环境。\n推荐镜像：OpenCloudOS、Ubuntu。",
+      "url": "https://cloud.tencent.com/document/product/1207/44363",
+      "verified_at": "2026-07-13",
+      "content_hash": "70c55c1f3d24db4b60a6125913e1901f848922d6a1fb288450b270f696a4ed69"
+    },
+    {
+      "chunk_id": "lighthouse_scenarios::008",
+      "source_id": "lighthouse_scenarios",
+      "product": "lighthouse",
+      "title": "轻量应用服务器 应用场景",
+      "section": "音视频服务端",
+      "text": "快速搭建低成本、低延迟、稳定可靠的中小规模音视频互动直播、点播应用服务端。\n推荐镜像：SRS 音视频服务器、互动直播房间服务。",
+      "url": "https://cloud.tencent.com/document/product/1207/44363",
+      "verified_at": "2026-07-13",
+      "content_hash": "5d96b99ad14c7bcc5d7672f1aadf0adb3f0b1d6333223745e25d024eafb9c7cc"
+    },
+    {
+      "chunk_id": "lighthouse_scenarios::009",
+      "source_id": "lighthouse_scenarios",
+      "product": "lighthouse",
+      "title": "轻量应用服务器 应用场景",
+      "section": "了解更多",
+      "text": "更多轻量应用服务器的典型应用场景，您可以参见 实践教程 、 第三方教程 以及 腾讯云开发者社区 中的 玩转 Lighthouse 技术专栏。",
+      "url": "https://cloud.tencent.com/document/product/1207/44363",
+      "verified_at": "2026-07-13",
+      "content_hash": "906315b1161957b8786788d3b7930494f75bd76a35699e82f22d0cf5d3ae43b7"
+    },
+    {
+      "chunk_id": "lighthouse_comparison::001",
+      "source_id": "lighthouse_comparison",
+      "product": "comparison",
+      "title": "轻量应用服务器 与其他产品对比",
+      "section": "正文",
+      "text": "轻量应用服务器（Tencent Cloud Lighthouse）是新一代面向轻量应用场景的云服务器，相比传统虚拟专用服务器（VPS）、虚拟主机（Virtual Hosting）具备多重优势。\n说明: 虚拟专用服务器（VPS） ：利用服务器虚拟化技术，将单个物理服务器划分为多个虚拟服务器，每台 VPS 服务器可拥有独立的 IP 地址。用户拥有 VPS 服务器完整的管理员权限，可以按需对服务器进行配置、安装软件等。 虚拟主机（Virtual Hosting） ：或称共享主机（Shared Web Hosting），是由多个网站底层共享同一个物理服务器（或共享一个云服务器，称作云虚拟主机），利用 Web Server（如 Apache 等）支撑多个网站。服务器中预装建站运行环境和数据库，同一服务器上承载的多个网站共享数据库、网络带宽和存储。每个用户拥有单独的 FTP 权限，可以上传网页文件至自己的目录空间。用户无登录服务器后台操作系统的权限，只能使用虚拟主机来建站。\n功能对比请参见下表：\n功能 轻量应用服务器 传统虚拟专用服务器 虚拟主机 服务器生命周期管理 ✔ ✔ × 服务器电源状态管理 ✔ ✔ × 系统镜像 ✔ ✔ × 应用模板 ✔ × × 一键部署应用(公司官网、博客、论坛等) ✔ × ✔ 应用管理 ✔ × × 独立 IP ✔ ✔ × 防火墙 ✔ ✔ × 服务器监控 ✔ ✔ × 远程登录服务器 ✔ ✔ × 集成其他云产品 ✔ × ×",
+      "url": "https://cloud.tencent.com/document/product/1207/49820",
+      "verified_at": "2026-07-13",
+      "content_hash": "000bd09f2cab1efc3d6eb7ada37442639494c2fc10241963dfa60ab7c73b34e1"
+    },
+    {
+      "chunk_id": "cvm_overview::001",
+      "source_id": "cvm_overview",
+      "product": "cvm",
+      "title": "云服务器 CVM 概述",
+      "section": "什么是腾讯云云服务器？",
+      "text": "腾讯云云服务器（Cloud Virtual Machine，CVM）是腾讯云提供的可扩展的计算服务。使用云服务器 CVM 避免了使用传统服务器时需要预估资源用量及前期投入的问题，帮助您在短时间内快速启动任意数量的云服务器并及时部署应用程序。\n云服务器 CVM 支持用户自定义一切资源：CPU、内存、硬盘、网络、安全等，并可以在需求发生变化时轻松地调整它们。",
+      "url": "https://cloud.tencent.com/document/product/213/495",
+      "verified_at": "2026-07-13",
+      "content_hash": "551074419b6536eb994933be095112603f8f520c47b3ace3e381840c099b13af"
+    },
+    {
+      "chunk_id": "cvm_overview::002",
+      "source_id": "cvm_overview",
+      "product": "cvm",
+      "title": "云服务器 CVM 概述",
+      "section": "如何使用云服务器？",
+      "text": "腾讯云提供如下方式进行云服务器的配置和管理：\n控制台 ：腾讯云提供的 Web 服务界面，用于配置和管理云服务器。\nAPI ：腾讯云也提供了 API 接口方便您管理云服务器 CVM。关于 API 说明，请参见 API 概览 。\nSDK： SDK 编程 。\nCloud Shell： 使用腾讯云 命令行工具 TCCLI 调用 CVM API。",
+      "url": "https://cloud.tencent.com/document/product/213/495",
+      "verified_at": "2026-07-13",
+      "content_hash": "9ef52269d5458b5aefcc440f41ce7d00321ae20f70e38d14ec31244d259da162"
+    },
+    {
+      "chunk_id": "cvm_overview::003",
+      "source_id": "cvm_overview",
+      "product": "cvm",
+      "title": "云服务器 CVM 概述",
+      "section": "相关概念",
+      "text": "使用云服务器 CVM 之前，您还需要了解以下概念：\n概念 说明 实例 云端的虚拟计算资源，包括 CPU、内存、操作系统、网络、磁盘等最基础的计算组件。腾讯云为云服务器提供了不同的 CPU、内存、存储和网络配置，详情请参见 实例规格 。 镜像 指云服务器 CVM 运行的预制模板，包括预配置的操作系统及预装软件。云服务器 CVM 提供 Windows，Linux 等多种预制镜像。 云硬盘 提供的分布式持久块存储设备，可以用作实例的系统盘或可扩展数据盘使用。 私有网络 腾讯云提供的虚拟、隔离的网络空间，与其他资源逻辑隔离。 IP 地址 腾讯云提供 内网 IP 和 公网 IP 。内网 IP 提供局域网（LAN）服务，使云服务器之间可以互相访问。通过公网IP，用户可以在云服务器实例上使用 Internet 服务。 弹性 IP 专为动态网络设计的静态公网 IP，满足快速排障需求。 安全组 安全组可以理解为是一种虚拟防火墙，具备状态检测和数据包过滤功能，用于一台或者多台云服务器网络访问控制，安全组是重要的网络安全隔离手段。",
+      "url": "https://cloud.tencent.com/document/product/213/495",
+      "verified_at": "2026-07-13",
+      "content_hash": "fc93f6950614b7db337553fb4570940d2cddfe94c8abfddbff377231a1c108cd"
+    },
+    {
+      "chunk_id": "cvm_overview::004",
+      "source_id": "cvm_overview",
+      "product": "cvm",
+      "title": "云服务器 CVM 概述",
+      "section": "快速购买及自定义配置云服务器",
+      "text": "如果您是个人用户并且首次购买云服务器，腾讯云推荐您通过我们提供的快速入门配置方案，可参考：\n快速配置 Windows 云服务器\n快速配置 Linux 云服务器\n如果您对云服务器配置有更高配置的需求，例如对于存储介质、容量、网络带宽以及安全组设置的自定义配置，可参考：\n自定义配置 Windows 云服务器\n自定义配置 Linux 云服务器",
+      "url": "https://cloud.tencent.com/document/product/213/495",
+      "verified_at": "2026-07-13",
+      "content_hash": "2fae72b60045c490fe999417fe8eb85c0479b25be35c24a2e1afa61149b02288"
+    },
+    {
+      "chunk_id": "cvm_overview::005",
+      "source_id": "cvm_overview",
+      "product": "cvm",
+      "title": "云服务器 CVM 概述",
+      "section": "云服务器定价",
+      "text": "CVM 支持包年包月和按量付费。更多信息，请参见 价格总览 。\nCVM 及相关资源的价格信息，请参见 产品定价 。",
+      "url": "https://cloud.tencent.com/document/product/213/495",
+      "verified_at": "2026-07-13",
+      "content_hash": "0d4eca8129f7733cdc5be6915d0e7d703986b8fc64aea9549bbae1f952bda512"
+    },
+    {
+      "chunk_id": "cvm_overview::006",
+      "source_id": "cvm_overview",
+      "product": "cvm",
+      "title": "云服务器 CVM 概述",
+      "section": "其他相关产品",
+      "text": "您可以使用弹性伸缩定时或根据条件自动地增加或减少服务器集群数量。更多信息，请参见 弹性伸缩产品文档 。\n您可以使用负载均衡横跨多个云服务器实例自动分配来自客户端的请求流量。更多信息，请参见 负载均衡产品文档 。\n您可以使用容器服务管理一组云服务器的应用生命周期。更多信息，请参见 容器服务产品文档 。\n您可以使用腾讯云可观测平台服务监控云服务器实例及其系统盘。更多信息，请参见 腾讯云可观测平台产品文档 。\n您可以在云上部署关系数据库，也可以使用腾讯云云数据库。更多信息，请参见 云数据库 MySQL 产品文档 。",
+      "url": "https://cloud.tencent.com/document/product/213/495",
+      "verified_at": "2026-07-13",
+      "content_hash": "ea34efd1c4e0e221cdcc8b4fa29ee66cbe6a296a75aef6021263d23d78822feb"
+    },
+    {
+      "chunk_id": "cvm_billing_overview::001",
+      "source_id": "cvm_billing_overview",
+      "product": "cvm",
+      "title": "云服务器 CVM 计费概述",
+      "section": "正文",
+      "text": "您可直接使用 CVM 价格计算器 查看您所需的各个产品的组合价格，估算资源成本。将所需产品添加至购买预算清单，更可实现一键购买。\n注意 为保证获取到的价格的准确性，请您登录腾讯云账户后查看。",
+      "url": "https://cloud.tencent.com/document/product/213/2179",
+      "verified_at": "2026-07-13",
+      "content_hash": "a769bbd0a5c9ddbe6d13620d664efc903b023ffad3155d906aa1ab984167eb01"
+    },
+    {
+      "chunk_id": "cvm_billing_overview::002",
+      "source_id": "cvm_billing_overview",
+      "product": "cvm",
+      "title": "云服务器 CVM 计费概述",
+      "section": "计费模式",
+      "text": "腾讯云提供五种类型的云服务器购买方式：包年包月、按量计费、竞价实例（波动型）、竞价实例（计划型）和包销计费，分别适用于不同场景下的用户需求，详情可参见 计费模式 。",
+      "url": "https://cloud.tencent.com/document/product/213/2179",
+      "verified_at": "2026-07-13",
+      "content_hash": "10eb72da3aa4b912194d23ca18aa5eb06285308186027d5fb874c8bc8d22647c"
+    },
+    {
+      "chunk_id": "cvm_billing_overview::003",
+      "source_id": "cvm_billing_overview",
+      "product": "cvm",
+      "title": "云服务器 CVM 计费概述",
+      "section": "实例",
+      "text": "实例决定了用于实例的主机硬件配置，每一个实例类型提供不同的计算和存储能力，您可以基于需要提供的服务规模而选择实例计算能力、存储空间和网络访问方式。\n根据底层硬件的不同，腾讯云目前提供了丰富的机型规格，具体详情可参见 实例规格 。\n关于不同实例类型价格，可参见 实例计费模式 。",
+      "url": "https://cloud.tencent.com/document/product/213/2179",
+      "verified_at": "2026-07-13",
+      "content_hash": "bf4c99962dacbf01751b9e800f082518401f08c37ce2322c1f64f554c237ff69"
+    },
+    {
+      "chunk_id": "cvm_billing_overview::004",
+      "source_id": "cvm_billing_overview",
+      "product": "cvm",
+      "title": "云服务器 CVM 计费概述",
+      "section": "存储",
+      "text": "腾讯云为云服务器实例提供了不同类型的灵活、经济且易于使用的数据存储设备。不同的存储设备具有不同的性能和价格，适用于不同的使用场景。存储依据不同的维度来划分，可以分成以下几种：\n按使用场景不同，分为系统盘和数据盘。\n按架构模式不同，分为云硬盘、本地盘和对象存储。\n目前腾讯云提供多种云硬盘类型，可参见 云硬盘类型 。\n计费模式可参见 云硬盘计费概述 。\n关于硬盘价格的详细信息，可参见 云硬盘价格总览 。",
+      "url": "https://cloud.tencent.com/document/product/213/2179",
+      "verified_at": "2026-07-13",
+      "content_hash": "a413a5b71cc18712b85bfb81bcbd59e3f5406a373fc1a0af43d65ffd341cea74"
+    },
+    {
+      "chunk_id": "cvm_billing_overview::005",
+      "source_id": "cvm_billing_overview",
+      "product": "cvm",
+      "title": "云服务器 CVM 计费概述",
+      "section": "网络带宽",
+      "text": "腾讯云提供的任何网络类型的运营商接入均为 BGP 多线路，保证线路质量。目前网络提供按流量与按带宽两种网络计费方式。\n按带宽计费：按公网传输速率（单位为 Mbps）计费，当您的带宽利用率高于10%时，可以考虑优先选择按带宽计费。\n按流量计费：按公网传输的数据总量（单位为 GB）计费，当您的带宽利用率低于10%时，可以考虑优先选择按流量计费。\n关于各种网络带宽计费模式的详细信息，可参见 公网计费模式 ， 具体价格请参见 网络带宽定价 。",
+      "url": "https://cloud.tencent.com/document/product/213/2179",
+      "verified_at": "2026-07-13",
+      "content_hash": "bf2d2715903aa667c5a4f32776b0c949529567b59be1daa22c7232d7b80a446e"
+    },
+    {
+      "chunk_id": "cvm_billing_overview::006",
+      "source_id": "cvm_billing_overview",
+      "product": "cvm",
+      "title": "云服务器 CVM 计费概述",
+      "section": "镜像",
+      "text": "使用镜像可能会产生一定的费用，各类型镜像费用说明如下，详细信息请参见 镜像计费说明 。\n镜像类型 说明 公共镜像 包含开源镜像及商业镜像： 开源镜像不产生 License 许可费用。 商业镜像会产生一定的 License 许可费用，请以实际下单时为准。 云镜像市场 费用由镜像提供商定价，既有免费镜像，也有付费镜像。以云镜像市场服务商提供的镜像计费方式为准。 自定义镜像 计费包含以下两部分： 快照费用：由于镜像底层使用了云硬盘快照服务，保留自定义镜像会产生一定的快照费用。国内地域提供80GiB的 赠送额度 ，超额后将按容量计费，详情请参见 快照计费概述 。 镜像费用：若自定义镜像的最终来源为付费镜像，且您使用了该自定义镜像，则需要收取镜像费用。 共享镜像 共享镜像是将创建好的自定义镜像分享给其他腾讯云账户的镜像。若该镜像最终来源为付费镜像且使用了该共享镜像，则收取镜像费用。",
+      "url": "https://cloud.tencent.com/document/product/213/2179",
+      "verified_at": "2026-07-13",
+      "content_hash": "db484cf2dc883b441c3a27eb6d2d738f860ffca329b9ef0f6e0a9526f34a1495"
+    },
+    {
+      "chunk_id": "vpc_overview::001",
+      "source_id": "vpc_overview",
+      "product": "cvm",
+      "title": "私有网络 产品概述",
+      "section": "正文",
+      "text": "私有网络（Virtual Private Cloud，VPC）是一块您在腾讯云上自定义的逻辑隔离网络空间，您可以为 云服务器 、 云数据库 等资源构建逻辑隔离的、用户自定义配置的网络空间，以提升用户云上资源的安全性，并满足不同的应用场景需求。您可通过如下视频认识私有网络。\n本文将为您介绍私有网络的核心组成部分、私有网络的多种连接方案及安全性。",
+      "url": "https://cloud.tencent.com/document/product/215/535",
+      "verified_at": "2026-07-13",
+      "content_hash": "0f086c31d2f4ab33759b404f96e60a01defb0136ef4da02dc1d5568851d4fcd8"
+    },
+    {
+      "chunk_id": "vpc_overview::002",
+      "source_id": "vpc_overview",
+      "product": "cvm",
+      "title": "私有网络 产品概述",
+      "section": "核心组成部分",
+      "text": "私有网络有三个核心组成部分：私有网络网段、子网、路由表。",
+      "url": "https://cloud.tencent.com/document/product/215/535",
+      "verified_at": "2026-07-13",
+      "content_hash": "0ed42755eb4227d7dbe29ee26743aa42b8dfe815a175a455249ccb2e691ed076"
+    },
+    {
+      "chunk_id": "vpc_overview::003",
+      "source_id": "vpc_overview",
+      "product": "cvm",
+      "title": "私有网络 产品概述",
+      "section": "私有网络网段",
+      "text": "用户在创建私有网络时，需要用 CIDR（无类别域间路由） 作为私有网络指定 IP 地址组。\n腾讯云私有网络 CIDR 支持使用如下私有网段中的任意一个：\n10.0 .0.0 - 10.255 .255.255（ 掩码范围需在12 - 28 之间）\n172.16 .0.0 - 172.31 .255.255（ 掩码范围需在12 - 28 之间）\n192.168 .0.0 - 192.168 .255.255 （ 掩码范围需在16 - 28 之间）\n说明： VPC CIDR（主）创建后不可修改，当 VPC 的主 CIDR 不满足业务分配时，您可以创建辅助 CIDR 来扩充网段，辅助 CIDR 相关信息请参见 编辑 IPv4 CIDR 。",
+      "url": "https://cloud.tencent.com/document/product/215/535",
+      "verified_at": "2026-07-13",
+      "content_hash": "39f884612d4dd6893e891ed36a344a4ad9653c0d6b9cce4b0281a029dd73fa56"
+    },
+    {
+      "chunk_id": "vpc_overview::004",
+      "source_id": "vpc_overview",
+      "product": "cvm",
+      "title": "私有网络 产品概述",
+      "section": "子网",
+      "text": "一个私有网络由至少一个子网组成，私有网络中的所有云资源（如云服务器、云数据库等）都必须部署在子网内，子网的 CIDR 必须在私有网络的 CIDR 内。\n私有网络具有 地域（Region） 属性（如广州），而子网具有 可用区（Zone） 属性（如广州一区），您可以为私有网络划分一个或多个子网，同一私有网络下不同子网默认内网互通，不同私有网络间（无论是否在同一地域）默认内网隔离。",
+      "url": "https://cloud.tencent.com/document/product/215/535",
+      "verified_at": "2026-07-13",
+      "content_hash": "fae538cf6ddb276bef36f4ae7967fc6944117f887cbf0c520ca137dd9527470a"
+    },
+    {
+      "chunk_id": "vpc_overview::005",
+      "source_id": "vpc_overview",
+      "product": "cvm",
+      "title": "私有网络 产品概述",
+      "section": "路由表",
+      "text": "用户创建私有网络时，系统会自动为其生成一个默认路由表，以保证同一个私有网络下的所有子网互通，当默认路由表中的路由策略无法满足应用时，您可以创建自定义路由表。\n更多关于路由表的介绍，请参见 路由表概述 。",
+      "url": "https://cloud.tencent.com/document/product/215/535",
+      "verified_at": "2026-07-13",
+      "content_hash": "796d8822fc0cf0676e99183231db4f41922c89d6f2e56ec8407d293a07a7395a"
+    },
+    {
+      "chunk_id": "vpc_overview::006",
+      "source_id": "vpc_overview",
+      "product": "cvm",
+      "title": "私有网络 产品概述",
+      "section": "私有网络连接",
+      "text": "腾讯云为您提供丰富的 VPC 连接方案，以满足不同用户的场景需求：\n通过弹性公网 IP 和 NAT 网关等，实现 VPC 内的云服务器连接公网。\n通过对等连接和云联网，实现不同 VPC 间的通信。\n通过 VPN 连接、专线接入和云联网，实现 VPC 与本地数据中心的互联。\n更多关于私有网络连接的介绍，请参见 VPC 连接方案概述 。",
+      "url": "https://cloud.tencent.com/document/product/215/535",
+      "verified_at": "2026-07-13",
+      "content_hash": "4529102a510806abb1c86205b8da2dfaa756d3c0d47d72644a5461ddeac38e53"
+    },
+    {
+      "chunk_id": "vpc_overview::007",
+      "source_id": "vpc_overview",
+      "product": "cvm",
+      "title": "私有网络 产品概述",
+      "section": "私有网络安全",
+      "text": "私有网络为云上逻辑隔离的网络空间，不同私有网络间相互隔离，保障您的业务安全：\n安全组 ：安全组是一种有状态的包过滤虚拟防火墙，用于控制实例级别的出入流量，是重要的网络安全隔离手段。\n网络 ACL ：网络 ACL 是一个子网级别的、无状态的包过滤虚拟防火墙，用于控制进出子网的数据流，可以精确到协议和端口粒度。\n访问管理（CAM） ：访问管理提供用户安全管理腾讯云账户下所有资源的访问权限。通过访问管理，您可以对私有网络的访问进行权限管理，例如，通过身份管理和策略管理控制用户访问私有网络的权限。\n更多私有网络安全性的介绍，请参见 安全管理 。",
+      "url": "https://cloud.tencent.com/document/product/215/535",
+      "verified_at": "2026-07-13",
+      "content_hash": "90eb503efc655545070143e51369c4528a8fa5a48ce61d06d54d16b1e3effc38"
+    },
+    {
+      "chunk_id": "cvm_private_network::001",
+      "source_id": "cvm_private_network",
+      "product": "cvm",
+      "title": "云服务器 内网服务",
+      "section": "正文",
+      "text": "内网服务即局域网（LAN）服务，云服务之间经由内部链路互相访问。腾讯云上的云产品可以经由 Internet 访问 ，也可经由腾讯云内网互相访问。腾讯云机房均由底层万兆/千兆互联，提供带宽高、时延低的内网通信服务，帮助您灵活构建网络架构。",
+      "url": "https://cloud.tencent.com/document/product/213/5225",
+      "verified_at": "2026-07-13",
+      "content_hash": "97905a5263d118a4162ff163630fd5e0aff8fb370dcd09e31cf9857a8ff0df9a"
+    },
+    {
+      "chunk_id": "cvm_private_network::002",
+      "source_id": "cvm_private_network",
+      "product": "cvm",
+      "title": "云服务器 内网服务",
+      "section": "概述",
+      "text": "内网 IP 地址是无法通过 Internet 访问的 IP 地址，是腾讯云内网服务的实现形式。每个实例都具有分配内网 IP 的默认网络接口（即 eth0），内网 IP 地址可由腾讯云自动分配也可由用户自定义（仅在 私有网络 环境下）。\n注意： 在操作系统内部自行变更内网 IP 会导致内网通讯中断。",
+      "url": "https://cloud.tencent.com/document/product/213/5225",
+      "verified_at": "2026-07-13",
+      "content_hash": "b376ea80333ffe9a9031926f35a17868389ba8a6d3fe2c5f05212585cab22a86"
+    },
+    {
+      "chunk_id": "cvm_private_network::003",
+      "source_id": "cvm_private_network",
+      "product": "cvm",
+      "title": "云服务器 内网服务",
+      "section": "属性",
+      "text": "内网服务具有用户属性，不同用户间相互隔离，即默认无法经由内网访问另一个用户的云服务。\n内网服务具有地域属性，不同地域间相互隔离，即默认无法经由内网访问同账户下不同地域的云服务。",
+      "url": "https://cloud.tencent.com/document/product/213/5225",
+      "verified_at": "2026-07-13",
+      "content_hash": "8f87b3e90dd5af67ef884142de52fed1b46d3971b2a54acdaed038b4c71baeb6"
+    },
+    {
+      "chunk_id": "cvm_private_network::004",
+      "source_id": "cvm_private_network",
+      "product": "cvm",
+      "title": "云服务器 内网服务",
+      "section": "适用场景",
+      "text": "内网 IP 可以用于负载均衡、云服务器实例之间内网互访、云服务器实例与其他云服务（如 TencentDB）之间内网互访。",
+      "url": "https://cloud.tencent.com/document/product/213/5225",
+      "verified_at": "2026-07-13",
+      "content_hash": "1fef2ac85c823ef93e74dbbfdbda6e80a72af59f60b430c68b3cb0b6f2c8ac5d"
+    },
+    {
+      "chunk_id": "cvm_private_network::005",
+      "source_id": "cvm_private_network",
+      "product": "cvm",
+      "title": "云服务器 内网服务",
+      "section": "地址分配",
+      "text": "每个云服务器实例在启动时都会被分配一个默认的内网 IP 地址。针对不同的网络环境，内网 IP 也有所不同：\n基础网络：内网 IP 地址由腾讯云自动分配，不可更改。\n私有网络：目前腾讯云私有网络 CIDR 支持使用三大私有网段中的任意一个，IP 地址范围如下：\n10.0 .0.0 - 10.255 .255.255（掩码范围需在12 - 28之间）\n172.16 .0.0 - 172.31 .255.255（掩码范围需在12 - 28之间）\n192.168 .0.0 - 192.168 .255.255（掩码范围需在16 - 28之间）",
+      "url": "https://cloud.tencent.com/document/product/213/5225",
+      "verified_at": "2026-07-13",
+      "content_hash": "bac7ad62677573cada92145b63802f8fcaa286c9fc56b9aedb9f39c1f437b853"
+    },
+    {
+      "chunk_id": "cvm_private_network::006",
+      "source_id": "cvm_private_network",
+      "product": "cvm",
+      "title": "云服务器 内网服务",
+      "section": "DNS 服务器地址",
+      "text": "内网 DNS 服务负责域名解析，如果 DNS 配置有误会造成域名无法访问。\n腾讯云在不同地域均提供了可靠的内网 DNS 服务器。具体配置如下：\n网络环境 地域 内网 DNS 服务器 私有网络 所有地域 183.60.83.19 183.60.82.98 基础网络 广州 广州一区： 10.112.65.31 10.112.65.32 广州二区（已裁撤）： 10.112.65.31 10.112.65.32 广州三区： 10.59.218.193 10.59.218.194 广州四区： 100.121.190.140 100.121.190.141 广州六区： 9.255.43.250 9.255.42.101 广州七区： 9.255.42.103 9.255.42.106 上海 9.193.104.247 11.122.34.35 北京 10.53.216.182 10.53.216.198 上海金融 11.104.160.251 29.165.14.67 深圳金融 100.83.224.91 100.83.224.88 北美 10.116.19.188 10.116.19.185 中国香港 10.243.28.52 10.164.55.3 新加坡 100.78.90.19 100.78.90.8 广州Open 10.59.218.18 10.112.65.51 成都 100.88.222.14 100.88.222.16 硅谷 100.102.22.21 100.102.22.30 法兰克福 100.120.52.60 100.120.52.61 首尔 10.165.180.53 10.165.180.62",
+      "url": "https://cloud.tencent.com/document/product/213/5225",
+      "verified_at": "2026-07-13",
+      "content_hash": "eb0402e64682e508902f998fe13d7241cd5ba2b42db6f4de9f7d48d836b9fc00"
+    },
+    {
+      "chunk_id": "cvm_private_network::007",
+      "source_id": "cvm_private_network",
+      "product": "cvm",
+      "title": "云服务器 内网服务",
+      "section": "操作指南",
+      "text": "您可以进行查看或修改实例内网 IP 地址等操作，详细指引请参见：\n获取实例内网 IP 地址和设置 DNS\n修改实例内网 IP 地址",
+      "url": "https://cloud.tencent.com/document/product/213/5225",
+      "verified_at": "2026-07-13",
+      "content_hash": "36c6ba32486345bf5e2708642de403e8cbac288d858f3a629f5390d05708cbef"
+    },
+    {
+      "chunk_id": "cvm_private_network::008",
+      "source_id": "cvm_private_network",
+      "product": "cvm",
+      "title": "云服务器 内网服务",
+      "section": "使用限制",
+      "text": "腾讯云为私有网络 VPC 环境中的 CVM 云服务器、云容器等提供默认的免费递归 DNS 解析服务，具体使用限制请参见 私有域解析公网递归解析服务说明 。",
+      "url": "https://cloud.tencent.com/document/product/213/5225",
+      "verified_at": "2026-07-13",
+      "content_hash": "332ca4d461678d558358ac06660a32ed0e3c08b5294ebc52a5cbb66cedca160f"
+    }
+  ]
+}

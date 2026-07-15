@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CloudCopilot 云产品选型助手</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css', v='20260715-1') }}">
+</head>
+<body>
+  <main class="page-shell">
+    <header class="hero">
+      <div>
+        <div class="eyebrow">CloudCopilot</div>
+        <h1>腾讯云产品选型助手</h1>
+        <p>像咨询顾问一样逐步了解需求，并用腾讯云官方资料支撑选型建议。</p>
+      </div>
+      <div class="hero-actions">
+        <button id="presentationButton" class="secondary-button" type="button">展示模式</button>
+        <button id="newChatButton" class="secondary-button" type="button">新建会话</button>
+      </div>
+    </header>
+
+    <section class="workspace">
+      <div class="chat-panel">
+        <div id="messages" class="messages" aria-live="polite">
+          <article class="message assistant-message">
+            <div class="avatar">AI</div>
+            <div class="bubble">
+              <strong>你好，我是 CloudCopilot。</strong>
+              <p>请描述项目用途、业务规模、预算或架构需求。不确定也没关系，我会每次只追问最关键的 1～2 项。</p>
+            </div>
+          </article>
+        </div>
+
+        <div id="status" class="status hidden" aria-live="polite"></div>
+
+        <div class="composer">
+          <textarea id="messageInput" rows="3" maxlength="4000" placeholder="输入需求，或直接回答 Agent 上一轮的问题……"></textarea>
+          <div class="composer-footer">
+            <span id="charCount">0 / 4000</span>
+            <button id="sendButton" type="button">发送</button>
+          </div>
+          <p class="privacy-note">API Key 仅保存在服务端。按 Ctrl + Enter 可发送。</p>
+        </div>
+      </div>
+
+      <aside id="report" class="report-panel">
+        <div class="empty-report">
+          <span>分析报告</span>
+          <p>完成第一轮对话后，这里会持续更新产品结论、风险和官方引用。</p>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="{{ url_for('static', filename='app.js', v='20260715-1') }}"></script>
+</body>
+</html>

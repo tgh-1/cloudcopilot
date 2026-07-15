@@ -1,0 +1,16 @@
+[Unit]
+Description=CloudCopilot Flask application
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/cloudcopilot
+EnvironmentFile=/opt/cloudcopilot/.env
+ExecStart=/opt/cloudcopilot/.venv/bin/gunicorn --workers 1 --threads 4 --timeout 120 --bind 127.0.0.1:8000 app:app
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
+

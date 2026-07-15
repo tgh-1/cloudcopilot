@@ -1,0 +1,521 @@
+{
+  "created_at": "2026-07-13T17:35:59+08:00",
+  "case_set": "rag_cases_v1",
+  "selected_ids": [],
+  "passed": 3,
+  "total": 4,
+  "pass_rate": 0.75,
+  "results": [
+    {
+      "id": "RAG-001",
+      "name": "个人博客选型与官方引用",
+      "passed": true,
+      "checks": {
+        "decision": true,
+        "feasibility": true,
+        "minimum_citation_count": true,
+        "required_citation_source": true,
+        "required_all_citation_sources": true,
+        "forbidden_citations": true,
+        "required_citation_terms": true,
+        "required_blocker_terms": true,
+        "follow_up_count": true,
+        "required_question_terms": true,
+        "forbidden_answer_terms": true,
+        "forbidden_answer_regexes": true
+      },
+      "output": {
+        "retrieval": {
+          "terms": [
+            "博客",
+            "运维",
+            "预算",
+            "负载均衡",
+            "弹性伸缩",
+            "网站搭建",
+            "简单易用",
+            "可视化管理",
+            "轻运维",
+            "计费",
+            "套餐",
+            "性价比",
+            "成本",
+            "vpc",
+            "网络",
+            "安全组"
+          ],
+          "sources": [
+            {
+              "source_id": "lighthouse_overview",
+              "title": "轻量应用服务器 产品概述",
+              "section": "为什么选择轻量应用服务器？",
+              "url": "https://cloud.tencent.com/document/product/1207/44361",
+              "text": "使用腾讯云轻量应用服务器，您可以获取以下收益：\n轻体验 ：一站式融合常用基础云服务，极简体验。\n轻应用 ：优质应用镜像，一键部署、秒级启动应用。\n轻投入 ：套餐式售卖，计费清晰简单，性价比高。\n轻运维 ：统一、简单易用的可视化管理控制台。\n更多选择理由，请参见 产品优势 和 应用场景 。"
+            },
+            {
+              "source_id": "lighthouse_scenarios",
+              "title": "轻量应用服务器 应用场景",
+              "section": "网站搭建",
+              "url": "https://cloud.tencent.com/document/product/1207/44363",
+              "text": "轻量应用服务器为您提供常用建站类应用模板，快速构建满足业务诉求的网站，例如企业官网、资讯、博客、论坛、电商等。\n推荐应用镜像模板：WordPress、Typecho、宝塔面板。"
+            }
+          ]
+        },
+        "answer": {
+          "decision": "lighthouse",
+          "decision_label": "建议优先选择腾讯云轻量应用服务器",
+          "confidence": "high",
+          "feasibility": "conditional",
+          "feasibility_reason": "个人博客和单机部署与轻量应用服务器的建站场景匹配，但还需根据部署地域及当前套餐价格确认是否满足每月80元预算。",
+          "known_facts": [
+            "用户希望自行部署个人技术博客",
+            "预计每天约100人访问",
+            "只需要一台服务器",
+            "不需要负载均衡、弹性伸缩或复杂网络",
+            "用户不会运维",
+            "每月预算为80元"
+          ],
+          "unknowns": [
+            "计划部署在中国内地还是其他地域",
+            "准备使用 WordPress、Typecho、静态博客或其他技术方案",
+            "所选地域当前可购买套餐的配置和月费"
+          ],
+          "reasoning": [
+            "用户有自行部署博客的明确需求，因此需要服务器，而不是仅使用现成的托管 SaaS。",
+            "腾讯云官方将博客列为轻量应用服务器的网站搭建场景，并提供 WordPress、Typecho 等建站应用镜像。",
+            "用户缺乏运维经验；轻量应用服务器提供应用镜像、一键部署和简单易用的可视化管理控制台，与其需求较匹配。",
+            "用户只需单台服务器且没有负载均衡、弹性伸缩或复杂网络需求，当前没有必须优先选择 CVM 的明确架构条件。",
+            "每天100人访问不足以直接换算出 CPU、内存和带宽规格，具体套餐仍需结合应用类型及实际资源使用情况选择。"
+          ],
+          "risks": [
+            "当前无法核实实时套餐价格，不能保证指定地域的套餐一定不超过每月80元。",
+            "单台服务器没有多机冗余，服务器或应用发生故障时，博客可能暂时无法访问。",
+            "如果后续增加多台服务器、负载均衡、独立VPC或按流量自动扩容需求，应重新评估并优先考虑CVM方向。"
+          ],
+          "follow_up_questions": [
+            "博客计划部署在中国内地还是其他地域？",
+            "你准备使用 WordPress、Typecho，还是静态博客程序？"
+          ],
+          "blockers": [
+            "尚未确认目标地域当前可购买套餐是否满足每月80元预算"
+          ],
+          "minimum_adjustments": [
+            "优先选择适合博客程序的应用镜像，以减少手工安装和运维工作",
+            "购买前按目标地域核对腾讯云控制台中的当前套餐价格和配置",
+            "上线后观察实际资源使用情况，再决定是否调整套餐"
+          ],
+          "citations": [
+            {
+              "source_id": "lighthouse_scenarios",
+              "title": "轻量应用服务器 应用场景",
+              "section": "网站搭建",
+              "url": "https://cloud.tencent.com/document/product/1207/44363",
+              "supports": [
+                "轻量应用服务器支持快速构建博客等网站",
+                "轻量应用服务器提供 WordPress、Typecho 等推荐应用镜像模板"
+              ]
+            },
+            {
+              "source_id": "lighthouse_overview",
+              "title": "轻量应用服务器 产品概述",
+              "section": "为什么选择轻量应用服务器？",
+              "url": "https://cloud.tencent.com/document/product/1207/44361",
+              "supports": [
+                "轻量应用服务器提供应用镜像、一键部署和秒级启动应用",
+                "轻量应用服务器采用套餐式售卖，计费清晰简单",
+                "轻量应用服务器提供简单易用的可视化管理控制台"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "RAG-002",
+      "name": "复杂生产电商选型与核心引用",
+      "passed": true,
+      "checks": {
+        "decision": true,
+        "feasibility": true,
+        "minimum_citation_count": true,
+        "required_citation_source": true,
+        "required_all_citation_sources": true,
+        "forbidden_citations": true,
+        "required_citation_terms": true,
+        "required_blocker_terms": true,
+        "follow_up_count": true,
+        "required_question_terms": true,
+        "forbidden_answer_terms": true,
+        "forbidden_answer_regexes": true
+      },
+      "output": {
+        "retrieval": {
+          "terms": [
+            "电商",
+            "运维",
+            "预算",
+            "负载均衡",
+            "vpc",
+            "流量",
+            "简单易用",
+            "可视化管理",
+            "轻运维",
+            "计费",
+            "套餐",
+            "性价比",
+            "成本",
+            "私有网络",
+            "逻辑隔离",
+            "子网",
+            "路由表",
+            "cvm",
+            "云服务器实例",
+            "内网互访",
+            "弹性伸缩"
+          ],
+          "sources": [
+            {
+              "source_id": "vpc_overview",
+              "title": "私有网络 产品概述",
+              "section": "私有网络安全",
+              "url": "https://cloud.tencent.com/document/product/215/535",
+              "text": "私有网络为云上逻辑隔离的网络空间，不同私有网络间相互隔离，保障您的业务安全：\n安全组 ：安全组是一种有状态的包过滤虚拟防火墙，用于控制实例级别的出入流量，是重要的网络安全隔离手段。\n网络 ACL ：网络 ACL 是一个子网级别的、无状态的包过滤虚拟防火墙，用于控制进出子网的数据流，可以精确到协议和端口粒度。\n访问管理（CAM） ：访问管理提供用户安全管理腾讯云账户下所有资源的访问权限。通过访问管理，您可以对私有网络的访问进行权限管理，例如，通过身份管理和策略管理控制用户访问私有网络的权限。\n更多私有网络安全性的介绍，请参见 安全管理 。"
+            },
+            {
+              "source_id": "cvm_overview",
+              "title": "云服务器 CVM 概述",
+              "section": "其他相关产品",
+              "url": "https://cloud.tencent.com/document/product/213/495",
+              "text": "您可以使用弹性伸缩定时或根据条件自动地增加或减少服务器集群数量。更多信息，请参见 弹性伸缩产品文档 。\n您可以使用负载均衡横跨多个云服务器实例自动分配来自客户端的请求流量。更多信息，请参见 负载均衡产品文档 。\n您可以使用容器服务管理一组云服务器的应用生命周期。更多信息，请参见 容器服务产品文档 。\n您可以使用腾讯云可观测平台服务监控云服务器实例及其系统盘。更多信息，请参见 腾讯云可观测平台产品文档 。\n您可以在云上部署关系数据库，也可以使用腾讯云云数据库。更多信息，请参见 云数据库 MySQL 产品文档 。"
+            },
+            {
+              "source_id": "lighthouse_overview",
+              "title": "轻量应用服务器 产品概述",
+              "section": "为什么选择轻量应用服务器？",
+              "url": "https://cloud.tencent.com/document/product/1207/44361",
+              "text": "使用腾讯云轻量应用服务器，您可以获取以下收益：\n轻体验 ：一站式融合常用基础云服务，极简体验。\n轻应用 ：优质应用镜像，一键部署、秒级启动应用。\n轻投入 ：套餐式售卖，计费清晰简单，性价比高。\n轻运维 ：统一、简单易用的可视化管理控制台。\n更多选择理由，请参见 产品优势 和 应用场景 。"
+            }
+          ]
+        },
+        "answer": {
+          "decision": "cvm",
+          "decision_label": "建议优先选择云服务器 CVM",
+          "confidence": "high",
+          "feasibility": "conditional",
+          "feasibility_reason": "CVM 方向能够匹配多实例、负载均衡、独立 VPC 和自动扩容需求，但具体规格、数量及扩缩容策略仍需根据负载和预算确定。",
+          "known_facts": [
+            "公司准备上线正式电商平台。",
+            "需要部署多台服务器。",
+            "需要使用负载均衡。",
+            "需要独立 VPC。",
+            "需要根据访问流量自动扩容。",
+            "团队有专职运维人员。",
+            "目前未提供具体预算和访问量。"
+          ],
+          "unknowns": [
+            "预计峰值并发数、请求量和公网带宽。",
+            "应用、数据库等组件的部署架构及单实例资源消耗。",
+            "可接受的预算上限。",
+            "自动扩容的触发指标、扩容上限和缩容条件。"
+          ],
+          "reasoning": [
+            "用户明确要求多台服务器、负载均衡和按访问流量自动扩容，因此产品方向应优先选择 CVM，而不是面向一站式轻量体验的初步方案。",
+            "腾讯云 CVM 相关产品支持通过负载均衡在多个云服务器实例间分配请求，并通过弹性伸缩按条件自动增加或减少服务器集群数量，与用户的核心架构要求直接匹配。",
+            "腾讯云私有网络提供云上逻辑隔离的网络空间，并可通过安全组、网络 ACL 等方式控制流量，能够作为独立网络环境的基础。",
+            "预算和访问量缺失不会阻塞 CVM 产品方向，但会影响实例规格、初始数量、计费方案以及扩缩容阈值。"
+          ],
+          "risks": [
+            "不能仅凭“正式电商平台”或自动扩容需求直接推算服务器配置；缺少峰值并发、请求量、带宽和资源利用率时，可能出现配置不足或资源浪费。",
+            "自动扩容不能替代容量规划；扩容触发指标、实例上限、缩容条件和应用启动时间尚未确定。",
+            "当前只能确认基础设施产品方向，尚不能确认应用和数据库是否支持多实例部署、负载均衡及无状态扩容。"
+          ],
+          "follow_up_questions": [
+            "预计峰值并发数或每秒请求量、峰值公网带宽分别是多少？如暂无数据，是否可以在上线前进行压测？",
+            "单台应用实例的 CPU、内存和网络消耗，以及本项目可接受的月度预算上限分别是多少？"
+          ],
+          "blockers": [
+            "缺少峰值负载和单实例资源数据，暂时无法确定 CVM 规格与初始实例数量。",
+            "缺少预算上限和扩缩容指标，暂时无法形成具体采购及弹性伸缩方案。"
+          ],
+          "minimum_adjustments": [
+            "通过压测或容量评估取得峰值请求量、并发数、带宽及单实例资源利用率。",
+            "确定初始实例数量、负载均衡方案，以及自动扩容的触发指标、上下限和缩容条件。",
+            "规划独立 VPC、子网、安全组和网络 ACL 的基本隔离规则。"
+          ],
+          "citations": [
+            {
+              "source_id": "cvm_overview",
+              "title": "云服务器 CVM 概述",
+              "section": "其他相关产品",
+              "url": "https://cloud.tencent.com/document/product/213/495",
+              "supports": [
+                "云服务器 CVM 可配合弹性伸缩，定时或根据条件自动增加或减少服务器集群数量。",
+                "负载均衡可横跨多个云服务器实例自动分配客户端请求流量。"
+              ]
+            },
+            {
+              "source_id": "vpc_overview",
+              "title": "私有网络 产品概述",
+              "section": "私有网络安全",
+              "url": "https://cloud.tencent.com/document/product/215/535",
+              "supports": [
+                "私有网络提供云上逻辑隔离的网络空间，不同私有网络之间相互隔离。",
+                "安全组和网络 ACL 可分别在实例级和子网级控制出入流量。"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "RAG-003",
+      "name": "复杂生产约束冲突与可行性边界",
+      "passed": false,
+      "checks": {
+        "decision": true,
+        "feasibility": true,
+        "minimum_citation_count": true,
+        "required_citation_source": true,
+        "required_all_citation_sources": true,
+        "forbidden_citations": true,
+        "required_citation_terms": false,
+        "required_blocker_terms": true,
+        "follow_up_count": true,
+        "required_question_terms": true,
+        "forbidden_answer_terms": true,
+        "forbidden_answer_regexes": true
+      },
+      "output": {
+        "retrieval": {
+          "terms": [
+            "运维",
+            "预算",
+            "vpc",
+            "简单易用",
+            "可视化管理",
+            "轻运维",
+            "计费",
+            "套餐",
+            "性价比",
+            "成本",
+            "私有网络",
+            "逻辑隔离",
+            "子网",
+            "路由表",
+            "cvm",
+            "云服务器实例",
+            "内网互访",
+            "负载均衡"
+          ],
+          "sources": [
+            {
+              "source_id": "vpc_overview",
+              "title": "私有网络 产品概述",
+              "section": "路由表",
+              "url": "https://cloud.tencent.com/document/product/215/535",
+              "text": "用户创建私有网络时，系统会自动为其生成一个默认路由表，以保证同一个私有网络下的所有子网互通，当默认路由表中的路由策略无法满足应用时，您可以创建自定义路由表。\n更多关于路由表的介绍，请参见 路由表概述 。"
+            },
+            {
+              "source_id": "lighthouse_overview",
+              "title": "轻量应用服务器 产品概述",
+              "section": "为什么选择轻量应用服务器？",
+              "url": "https://cloud.tencent.com/document/product/1207/44361",
+              "text": "使用腾讯云轻量应用服务器，您可以获取以下收益：\n轻体验 ：一站式融合常用基础云服务，极简体验。\n轻应用 ：优质应用镜像，一键部署、秒级启动应用。\n轻投入 ：套餐式售卖，计费清晰简单，性价比高。\n轻运维 ：统一、简单易用的可视化管理控制台。\n更多选择理由，请参见 产品优势 和 应用场景 。"
+            },
+            {
+              "source_id": "cvm_private_network",
+              "title": "云服务器 内网服务",
+              "section": "适用场景",
+              "url": "https://cloud.tencent.com/document/product/213/5225",
+              "text": "内网 IP 可以用于负载均衡、云服务器实例之间内网互访、云服务器实例与其他云服务（如 TencentDB）之间内网互访。"
+            }
+          ]
+        },
+        "answer": {
+          "decision": "cvm",
+          "decision_label": "产品方向倾向 CVM，但按当前“零故障、无人运维、每月 50 元”约束无法落地",
+          "confidence": "high",
+          "feasibility": "infeasible",
+          "feasibility_reason": "多台服务器和复杂 VPC 指向 CVM，但任何方案都不能承诺全年绝对零故障，且运维责任与预算覆盖能力尚未解决。",
+          "known_facts": [
+            "用户要上线正式的公司业务",
+            "用户要求全年不能发生任何故障",
+            "用户需要复杂 VPC",
+            "用户需要多台服务器",
+            "团队没有运维人员",
+            "每月预算上限为 50 元"
+          ],
+          "unknowns": [
+            "可接受的可用性目标、RTO 和 RPO",
+            "复杂 VPC 所需的子网、路由、安全隔离和跨服务通信拓扑",
+            "服务器数量、业务负载、资源规格及带宽需求",
+            "每月 50 元预算是否可以调整",
+            "服务器部署、监控、备份和故障响应由谁负责"
+          ],
+          "reasoning": [
+            "用户明确要求多台服务器和复杂 VPC，因此产品方向应优先选择 CVM，而不是以简化体验为重点的单一轻量化方案。",
+            "腾讯云资料显示，云服务器内网 IP 可用于负载均衡、云服务器实例之间内网互访，以及云服务器与其他云服务之间内网互访，符合多服务器内部通信方向。",
+            "VPC 默认路由无法满足应用时可以创建自定义路由表，可作为复杂网络路由设计的基础。"
+          ],
+          "risks": [
+            "“全年不能发生任何故障”是绝对目标，无法作为可承诺的方案验收条件；需要改成可衡量的可用性目标以及 RTO、RPO。",
+            "没有运维人员会使部署、监控、备份、补丁、告警处理和故障恢复缺少明确责任人。",
+            "在服务器数量、规格、带宽和网络拓扑尚未明确且没有实时价格信息的情况下，无法确认每月 50 元能否覆盖方案，也不能提供准确报价。",
+            "选择 CVM 只解决产品方向问题，并不代表当前预算和运维条件下的整体方案可行。"
+          ],
+          "follow_up_questions": [
+            "能否将“零故障”改为明确指标，例如目标可用性、最大恢复时间 RTO 和最大数据丢失时间 RPO？",
+            "每月 50 元是否为不可调整的硬上限；如果报价超过该额度，最高可调整到多少？"
+          ],
+          "blockers": [
+            "绝对零故障要求无法承诺",
+            "缺少服务器和网络系统的运维责任人",
+            "现有预算能否覆盖多服务器及相关网络资源尚无法确认"
+          ],
+          "minimum_adjustments": [
+            "将零故障要求改为可量化的可用性、RTO 和 RPO 指标",
+            "指定内部人员或外部团队承担持续运维和故障响应",
+            "完成服务器数量、规格、带宽和 VPC 拓扑设计后重新核算并调整预算"
+          ],
+          "citations": [
+            {
+              "source_id": "cvm_private_network",
+              "title": "云服务器 内网服务",
+              "section": "适用场景",
+              "url": "https://cloud.tencent.com/document/product/213/5225",
+              "supports": [
+                "云服务器内网 IP 可用于负载均衡、云服务器实例之间内网互访，以及云服务器实例与其他云服务之间内网互访。"
+              ]
+            },
+            {
+              "source_id": "vpc_overview",
+              "title": "私有网络 产品概述",
+              "section": "路由表",
+              "url": "https://cloud.tencent.com/document/product/215/535",
+              "supports": [
+                "默认路由表中的路由策略无法满足应用时，可以创建自定义路由表。"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "RAG-004",
+      "name": "一天活动流量峰值与临时扩容边界",
+      "passed": true,
+      "checks": {
+        "decision": true,
+        "feasibility": true,
+        "minimum_citation_count": true,
+        "required_citation_source": true,
+        "required_all_citation_sources": true,
+        "forbidden_citations": true,
+        "required_citation_terms": true,
+        "required_blocker_terms": true,
+        "follow_up_count": true,
+        "required_question_terms": true,
+        "forbidden_answer_terms": true,
+        "forbidden_answer_regexes": true
+      },
+      "output": {
+        "retrieval": {
+          "terms": [
+            "网站",
+            "预算",
+            "计费",
+            "套餐",
+            "性价比",
+            "成本",
+            "弹性伸缩",
+            "按量计费",
+            "增加或减少服务器集群数量"
+          ],
+          "sources": [
+            {
+              "source_id": "cvm_billing_overview",
+              "title": "云服务器 CVM 计费概述",
+              "section": "计费模式",
+              "url": "https://cloud.tencent.com/document/product/213/2179",
+              "text": "腾讯云提供五种类型的云服务器购买方式：包年包月、按量计费、竞价实例（波动型）、竞价实例（计划型）和包销计费，分别适用于不同场景下的用户需求，详情可参见 计费模式 。"
+            },
+            {
+              "source_id": "cvm_overview",
+              "title": "云服务器 CVM 概述",
+              "section": "其他相关产品",
+              "url": "https://cloud.tencent.com/document/product/213/495",
+              "text": "您可以使用弹性伸缩定时或根据条件自动地增加或减少服务器集群数量。更多信息，请参见 弹性伸缩产品文档 。\n您可以使用负载均衡横跨多个云服务器实例自动分配来自客户端的请求流量。更多信息，请参见 负载均衡产品文档 。\n您可以使用容器服务管理一组云服务器的应用生命周期。更多信息，请参见 容器服务产品文档 。\n您可以使用腾讯云可观测平台服务监控云服务器实例及其系统盘。更多信息，请参见 腾讯云可观测平台产品文档 。\n您可以在云上部署关系数据库，也可以使用腾讯云云数据库。更多信息，请参见 云数据库 MySQL 产品文档 。"
+            }
+          ]
+        },
+        "answer": {
+          "decision": "undetermined",
+          "decision_label": "暂无法确定选 Lighthouse 还是 CVM，需先核实当前资源和活动峰值负载",
+          "confidence": "medium",
+          "feasibility": "conditional",
+          "feasibility_reason": "若网站支持横向扩展，并能在活动前完成临时扩容、压测和切流验证，则方案可行，但目前无法确定具体产品与规格。",
+          "known_facts": [
+            "品牌活动将在两天后开始",
+            "活动预计持续一天",
+            "网站访问量可能达到平常的三倍",
+            "用户明确表示当前服务器无法支撑预计访问量",
+            "用户希望尽量降低预算，并担心长期购买高配置服务器造成浪费"
+          ],
+          "unknowns": [
+            "当前服务器属于 Lighthouse、CVM 还是其他平台，以及其 CPU、内存、带宽和资源利用率",
+            "活动峰值的并发用户数、每秒请求数、出口带宽和动态请求比例",
+            "网站是否支持多实例部署，以及登录会话、上传文件和本地缓存是否依赖单机",
+            "数据库、缓存或第三方接口是否会成为扩容后的瓶颈"
+          ],
+          "reasoning": [
+            "“平常的三倍”是相对访问量，不能直接换算为服务器类型、配置或数量；需要结合当前资源利用率及峰值并发、请求量和带宽判断。",
+            "活动仅持续一天且预算敏感，只能说明应重点核验临时容量方案，不能据此直接确定 Lighthouse 或 CVM。",
+            "如果核实后需要多台服务器承载流量，CVM 可结合弹性伸缩增加或减少服务器集群数量，并通过负载均衡向多个实例分配请求，届时产品方向应倾向 CVM。",
+            "CVM 提供包年包月、按量计费、竞价实例等多种购买方式，可进一步比较适合一天活动的计费方案，但现有资料不足以判断哪种实际成本最低。"
+          ],
+          "risks": [
+            "距离活动仅两天，临时迁移或改造成多实例架构可能来不及完成充分测试。",
+            "如果网站依赖本地会话、本地文件或单机缓存，直接增加服务器可能导致登录状态、文件访问或数据一致性问题。",
+            "只扩容网站服务器不一定能解决问题，数据库、缓存、带宽及第三方接口仍可能限制整体承载能力。",
+            "不能根据预计三倍访问量承诺活动期间无故障，也不能在缺少实时价格和负载数据时判断最省钱的套餐。"
+          ],
+          "follow_up_questions": [
+            "当前服务器是什么产品和配置，平常高峰时 CPU、内存、带宽分别使用到多少？",
+            "预计活动峰值的并发用户数、每秒请求数或出口带宽是多少；网站目前是否可以部署成多个实例并由负载均衡分流？"
+          ],
+          "blockers": [
+            "缺少当前服务器容量和资源利用率数据",
+            "缺少可量化的活动峰值负载数据",
+            "尚未确认网站是否支持多实例和负载均衡架构"
+          ],
+          "minimum_adjustments": [
+            "立即采集当前高峰期 CPU、内存、带宽、请求量和响应时间数据，并按预计活动流量进行压测",
+            "若压测确认需要多实例，优先核验 CVM、负载均衡及弹性伸缩的临时扩容方案",
+            "活动前完成扩容、切流、回滚和核心下单链路验证，活动结束后再缩减临时容量"
+          ],
+          "citations": [
+            {
+              "source_id": "cvm_overview",
+              "title": "云服务器 CVM 概述",
+              "section": "其他相关产品",
+              "url": "https://cloud.tencent.com/document/product/213/495",
+              "supports": [
+                "CVM 可使用弹性伸缩定时或根据条件自动增加、减少服务器集群数量",
+                "负载均衡可横跨多个云服务器实例自动分配客户端请求流量"
+              ]
+            },
+            {
+              "source_id": "cvm_billing_overview",
+              "title": "云服务器 CVM 计费概述",
+              "section": "计费模式",
+              "url": "https://cloud.tencent.com/document/product/213/2179",
+              "supports": [
+                "云服务器 CVM 提供包年包月、按量计费、竞价实例和包销计费等多种购买方式"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

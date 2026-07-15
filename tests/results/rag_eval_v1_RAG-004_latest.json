@@ -1,0 +1,128 @@
+{
+  "created_at": "2026-07-13T17:33:00+08:00",
+  "case_set": "rag_cases_v1",
+  "selected_ids": [
+    "RAG-004"
+  ],
+  "passed": 1,
+  "total": 1,
+  "pass_rate": 1.0,
+  "results": [
+    {
+      "id": "RAG-004",
+      "name": "一天活动流量峰值与临时扩容边界",
+      "passed": true,
+      "checks": {
+        "decision": true,
+        "feasibility": true,
+        "minimum_citation_count": true,
+        "required_citation_source": true,
+        "required_all_citation_sources": true,
+        "forbidden_citations": true,
+        "required_citation_terms": true,
+        "required_blocker_terms": true,
+        "follow_up_count": true,
+        "required_question_terms": true,
+        "forbidden_answer_terms": true,
+        "forbidden_answer_regexes": true
+      },
+      "output": {
+        "retrieval": {
+          "terms": [
+            "网站",
+            "预算",
+            "计费",
+            "套餐",
+            "性价比",
+            "成本",
+            "弹性伸缩",
+            "按量计费",
+            "增加或减少服务器集群数量"
+          ],
+          "sources": [
+            {
+              "source_id": "cvm_billing_overview",
+              "title": "云服务器 CVM 计费概述",
+              "section": "计费模式",
+              "url": "https://cloud.tencent.com/document/product/213/2179",
+              "text": "腾讯云提供五种类型的云服务器购买方式：包年包月、按量计费、竞价实例（波动型）、竞价实例（计划型）和包销计费，分别适用于不同场景下的用户需求，详情可参见 计费模式 。"
+            },
+            {
+              "source_id": "cvm_overview",
+              "title": "云服务器 CVM 概述",
+              "section": "其他相关产品",
+              "url": "https://cloud.tencent.com/document/product/213/495",
+              "text": "您可以使用弹性伸缩定时或根据条件自动地增加或减少服务器集群数量。更多信息，请参见 弹性伸缩产品文档 。\n您可以使用负载均衡横跨多个云服务器实例自动分配来自客户端的请求流量。更多信息，请参见 负载均衡产品文档 。\n您可以使用容器服务管理一组云服务器的应用生命周期。更多信息，请参见 容器服务产品文档 。\n您可以使用腾讯云可观测平台服务监控云服务器实例及其系统盘。更多信息，请参见 腾讯云可观测平台产品文档 。\n您可以在云上部署关系数据库，也可以使用腾讯云云数据库。更多信息，请参见 云数据库 MySQL 产品文档 。"
+            }
+          ]
+        },
+        "answer": {
+          "decision": "undetermined",
+          "decision_label": "暂无法在 Lighthouse 与 CVM 之间定型，先核实峰值负载；如需多实例分流或自动扩缩容，则倾向 CVM",
+          "confidence": "medium",
+          "feasibility": "conditional",
+          "feasibility_reason": "活动仅剩两天，临时扩容方向可评估，但能否及时落地取决于当前服务器资源、峰值负载和现有网站是否支持多实例部署。",
+          "known_facts": [
+            "品牌活动将在两天后开始，持续一天。",
+            "预计活动期间网站访问量约为平常的三倍。",
+            "用户明确表示当前服务器无法支撑预计访问量。",
+            "用户希望避免长期购买高配置服务器，并尽量降低预算。"
+          ],
+          "unknowns": [
+            "当前服务器的 CPU、内存、带宽配置及高峰期资源利用率。",
+            "活动峰值的并发用户数、每秒请求数或带宽需求。",
+            "网站瓶颈位于计算、内存、带宽、数据库还是其他组件。",
+            "网站是否支持部署到多台服务器并通过负载均衡分流。",
+            "是否需要根据负载自动增加或减少服务器数量。"
+          ],
+          "reasoning": [
+            "“访问量是平常三倍”不能直接换算成服务器规格；必须结合当前配置、资源利用率以及峰值并发或请求量判断容量差额。",
+            "一天的短期活动峰值本身不足以确定 Lighthouse 或 CVM。",
+            "如果实测后需要多台服务器分流，或需要按条件自动增减实例，CVM 可结合负载均衡和弹性伸缩作为重点核验方向。",
+            "CVM 提供按量计费等多种购买方式，可用于评估短期用量方案，但现有资料不足以确定具体费用或最省钱的配置。"
+          ],
+          "risks": [
+            "若不先定位当前瓶颈，单纯提高服务器配置仍可能无法解决数据库或带宽等环节的问题。",
+            "活动距离现在只有两天，多实例部署、数据一致性、会话处理和切换验证能否及时完成尚不明确。",
+            "不能承诺扩容后零故障，也不能仅依据三倍访问量确定实例规格和数量。",
+            "弹性伸缩和负载均衡是否适合现有网站架构仍需验证。"
+          ],
+          "follow_up_questions": [
+            "当前服务器的 CPU、内存和公网带宽分别是多少，平常高峰时 CPU、内存及带宽利用率各是多少？",
+            "活动预计峰值并发数或每秒请求数是多少；如果没有预测数据，是否有近期访问日志或压测结果可供估算？"
+          ],
+          "blockers": [
+            "缺少当前服务器资源利用率和活动峰值负载数据，无法确定所需规格与数量。",
+            "尚未确认网站能否在两天内完成临时扩容部署和验证。"
+          ],
+          "minimum_adjustments": [
+            "立即采集当前高峰期的 CPU、内存、带宽、请求量和响应时间数据，并进行接近活动峰值的压测。",
+            "根据实测容量差额制定仅覆盖活动时段的临时扩容方案；若必须多实例分流或自动扩缩容，优先核验 CVM、负载均衡与弹性伸缩组合。",
+            "在活动前完成部署、回滚和基础压力验证，不直接按“三倍访问量”购买三倍配置。"
+          ],
+          "citations": [
+            {
+              "source_id": "cvm_overview",
+              "title": "云服务器 CVM 概述",
+              "section": "其他相关产品",
+              "url": "https://cloud.tencent.com/document/product/213/495",
+              "supports": [
+                "弹性伸缩可以定时或根据条件自动增加或减少服务器集群数量。",
+                "负载均衡可以横跨多个云服务器实例自动分配客户端请求流量。"
+              ]
+            },
+            {
+              "source_id": "cvm_billing_overview",
+              "title": "云服务器 CVM 计费概述",
+              "section": "计费模式",
+              "url": "https://cloud.tencent.com/document/product/213/2179",
+              "supports": [
+                "云服务器 CVM 提供包年包月、按量计费、竞价实例和包销计费等多种购买方式。"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
